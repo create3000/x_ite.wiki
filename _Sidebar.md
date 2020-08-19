@@ -1,6 +1,7 @@
 * [Getting Started](https://github.com/create3000/x_ite/wiki)
 * [What's New](https://github.com/create3000/x_ite/wiki/What's-New)
 * [Features](https://github.com/create3000/x_ite/wiki/Features)
+* [Browser Support](https://github.com/create3000/x_ite/wiki/Browser-Support)
 * [Supported Nodes](https://github.com/create3000/x_ite/wiki/Supported-Nodes)
 * [Accessing the External Browser](https://github.com/create3000/x_ite/wiki/Accessing-the-External-Browser)
 * [XHTML DOM Integration](https://github.com/create3000/x_ite/wiki/XHTML-DOM-Integration)
