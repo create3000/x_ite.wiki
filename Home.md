@@ -109,8 +109,6 @@ To get X\_ITE working you must include the CSS file »x\_ite.css« and the JavaS
 
 You can style the &lt;X3DCanvas&gt; tag as every HTML tag with CSS as well as you can place it everywhere within the DOM tree.
 
-**Note:** also have a look at [Using Firefox, Chrome and Opera with Local Files](http://create3000.de/x_ite/getting-started/#using-firefox-chrome-and-opera-with-local-files).
-
 Supported File Formats
 ----------------------
 
