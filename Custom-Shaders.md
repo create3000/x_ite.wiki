@@ -122,7 +122,24 @@ A ComposedShader node provides the capability to define custom fields like the S
 Node fields
 -----------
 
-<table class=" table"><thead><tr><th scope="col">X3D texture type</th><th scope="col">GLSL variable type</th></tr></thead><tbody><tr><td>X3DTexture2DNode</td><td>sampler2D</td></tr><tr><td>X3DEnvironmentTextureNode</td><td>samplerCube</td></tr></tbody></table>
+<table class=" table">
+   <thead>
+      <tr>
+         <th scope="col">X3D texture type</th>
+         <th scope="col">GLSL variable type</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>X3DTexture2DNode</td>
+         <td>sampler2D</td>
+      </tr>
+      <tr>
+         <td>X3DEnvironmentTextureNode</td>
+         <td>samplerCube</td>
+      </tr>
+   </tbody>
+</table>
 
 X3D field types to GLSL data types
 ----------------------------------
