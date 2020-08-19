@@ -1,4 +1,4 @@
-Projects
+GitHub Projects
 
 * [X_ITE](https://github.com/create3000/x_ite)
 * [Titania](https://github.com/create3000/titania)
