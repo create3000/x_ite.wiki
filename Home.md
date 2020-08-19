@@ -208,14 +208,14 @@ Accessing the External Browser
 
 X\_ITE is designed to provide access to a browser and its contained scene graph via JavaScript, either within an internal X3D Script node or an external HTML script.
 
-[Learn more how to access the external browser.](http://create3000.de/x_ite/accessing-the-external-browser/)
+[Learn more how to access the external browser.](https://github.com/create3000/x_ite/wiki/Accessing-the-External-Browser)
 
 XHTML DOM Integration
 =====================
 
 XHTML DOM integration allows you to integrate 3D content seamlessly into your webpage, with just a JavaScript file included the scene can be written directly into the XHTML markup. There are no further plug-ins needed anymore.
 
-[Learn more about how XHTML and X3D can operate together.](http://create3000.de/x_ite/xhtml-dom-integration/)
+[Learn more about how XHTML and X3D can operate together.](https://github.com/create3000/x_ite/wiki/XHTML-DOM-Integration)
 
 We show you a simple example how you can manipulate the X3D DOM in JavaScript like you would do it with any HTML.
 
