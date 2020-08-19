@@ -16,12 +16,12 @@ X3D Examples
 
 \[c3-x3d-examples description="X\_ITE"\]
 
-Download X\_ITE v\[X\_ITE\_VERSION\]
+Download X\_ITE
 ====================================
 
 There is a ZIP archive available to locally install X\_ITE on your server. Compressed and uncompressed copies of X\_ITE files are available. The uncompressed file (x\_ite.js) is best used during development or debugging; the compressed file (x\_ite.min.js) saves bandwidth and improves performance in production.
 
-[Download X\_ITE v\[X\_ITE\_VERSION\] ZIP archive](https://code.create3000.de/x_ite/%5BX_ITE_VERSION%5D/dist/x_ite.zip)
+[Download X\_ITE ZIP archive](https://github.com/create3000/x_ite/blob/latest/dist/x_ite.zip)
 
 Using X\_ITE with a CDN
 -----------------------
