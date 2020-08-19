@@ -8,6 +8,8 @@ However, you will often want to perform special effects or special cases for you
 Example
 =======
 
+![Shader Example](https://create3000.github.io/x_ite-docs/water-quality.png)
+
 [X3DCanvas src="http://media.create3000.de/components/X3D/WaterQuality/WaterQuality.x3d"][![shader ](../../uploads/2017/08/shader.png "[Tags]")](http://create3000.de/wp-content/uploads/2017/08/shader.png)[/X3DCanvas]
 
 Shaders and Shader Definition
