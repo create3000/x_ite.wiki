@@ -10,3 +10,4 @@
   * [Field Services and Objects](https://github.com/create3000/x_ite/wiki/Field-Services-and-Objects) 
   * [Route Services](https://github.com/create3000/x_ite/wiki/Route-services)
   * [Prototype Services](https://github.com/create3000/x_ite/wiki/Prototype-Services)
+  * [Constants Services](https://github.com/create3000/x_ite/wiki/Constants-Service)
