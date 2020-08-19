@@ -176,7 +176,7 @@ For example, we could provide a text description of the X3D element or provide a
 Attributes of the X3DCanvas Tag
 ===============================
 
-The HTML **&lt;X3D****Canvas&gt; tag** defines the main content of the X3D document. The &lt;X3DCanvas&gt; tag has three attributes that define different behaviours. All of these attributes are optional.
+The HTML **&lt;X3DCanvas&gt; tag** defines the main content of the X3D document. The &lt;X3DCanvas&gt; tag has three attributes that define different behaviours. All of these attributes are optional.
 
 **cache**
 
