@@ -232,7 +232,7 @@ Example
 More Options
 ------------
 
-More options can be adjusted using [the Browser object](http://create3000.de/users-guide/ecmascript-object-and-function-definitions/browser-services/#browser-object) and Browser Options for scene specific adjustments.
+More options can be adjusted using [the Browser object](https://github.com/create3000/x_ite/wiki/Browser-Services#browser-object) and Browser Options for scene specific adjustments.
 
 Accessing the External Browser
 ==============================
