@@ -28,7 +28,7 @@ X3D comes with a fixed set of objects, called *nodes,* which will cover most of 
 
 X\_ITE works seamlessly together with Titania. There is a X\_ITE Compatibility Mode in Titania that makes that everything looks equal both in Titania and X\_ITE, additionally scripts, and shaders provide the same functionality.
 
-There is excellent build in support for Gouraud and Phong shading. Gouraud and Phong shading are the most popular shading algorithm in use today. This methods were developed by Henri Gouraud and Phong Bui-Toung. If the build in shading methods are not enough for you there is support for [Custom Shaders](http://create3000.de/x_ite/custom-shaders/). Don't bother about *uniform variables, shader compilation, and texture loading.* With the Composed Shader node it is easy to write to your own shader even if you are a beginner, but it is also all there for professionals. There is a standardized shader API similar to GLSL that makes it easy to convert your existing shaders. The build in shaders support eight simultaneous local lights for each Shape node, Color node attached to a geometry is supported. There is smooth texture mapping adjustable with TextureProperties node and normals can be auto generated depending on *creaseAngle* if you wish smooth shading.
+There is excellent build in support for Gouraud and Phong shading. Gouraud and Phong shading are the most popular shading algorithm in use today. This methods were developed by Henri Gouraud and Phong Bui-Toung. If the build in shading methods are not enough for you there is support for [Custom Shaders](https://github.com/create3000/x_ite/wiki/Custom-Shaders). Don't bother about *uniform variables, shader compilation, and texture loading.* With the Composed Shader node it is easy to write to your own shader even if you are a beginner, but it is also all there for professionals. There is a standardized shader API similar to GLSL that makes it easy to convert your existing shaders. The build in shaders support eight simultaneous local lights for each Shape node, Color node attached to a geometry is supported. There is smooth texture mapping adjustable with TextureProperties node and normals can be auto generated depending on *creaseAngle* if you wish smooth shading.
 
 Complex routing graphs can be created. The event model of X3D allows the creation of connections between fields (routes) and event are propagated along those connections. The behavior graph collects all of these field connections. It can be changed dynamically by rerouting, adding or breaking connections. Events are injected into the system and propagated through the behavior graph in a well defined order.
 
@@ -38,7 +38,7 @@ To add special effects and environment sound to your scenes there is support for
 
 You can create text quick and easy. Use the Text node which can load remote font files in TrueType and OpenType format but there are also build in fonts.
 
-If this is not enough for you have a look at [Supported Nodes](http://create3000.de/x_ite/supported-nodes/) there is sure what you need.
+If this is not enough for you have a look at [Supported Nodes](https://github.com/create3000/x_ite/wiki/Supported-Nodes) there is sure what you need.
 
 Code Features
 =============
