@@ -7,6 +7,7 @@
 * [XHTML DOM Integration](https://github.com/create3000/x_ite/wiki/XHTML-DOM-Integration)
 * [Custom Shaders](https://github.com/create3000/x_ite/wiki/Custom-Shaders)
 * [How To Configure Your Web Server](https://github.com/create3000/x_ite/wiki/How-To-Configure-Your-Web-Server)
+* [Script Node Authoring Interface](https://github.com/create3000/x_ite/wiki/Script-Node-Authoring-Interface)
 * [ECMAScript Object and Function Definitions](https://github.com/create3000/x_ite/wiki/ECMAScript-Object-and-Function-Definitions)
   * [Browser Services](https://github.com/create3000/x_ite/wiki/Browser-Services)
   * [Scene Services](https://github.com/create3000/x_ite/wiki/Scene-Services)
