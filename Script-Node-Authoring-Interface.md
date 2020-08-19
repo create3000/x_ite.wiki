@@ -40,35 +40,35 @@ Numeric, boolean, and string literals are allowed. Numeric literals can be integ
    </thead>
    <tbody>
       <tr>
-         <td>\\b</td>
+         <td>\b</td>
          <td>backspace</td>
       </tr>
       <tr>
-         <td>\\f</td>
+         <td>\f</td>
          <td>form feed</td>
       </tr>
       <tr>
-         <td>\\n</td>
+         <td>\n</td>
          <td>new line</td>
       </tr>
       <tr>
-         <td>\\r</td>
+         <td>\r</td>
          <td>carriage return</td>
       </tr>
       <tr>
-         <td>\\t</td>
+         <td>\t</td>
          <td>tab</td>
       </tr>
       <tr>
-         <td>\\'</td>
+         <td>\'</td>
          <td>single quote (apostrophe)</td>
       </tr>
       <tr>
-         <td>\\"</td>
+         <td>\"</td>
          <td>double quote</td>
       </tr>
       <tr>
-         <td>\\\\</td>
+         <td>\\</td>
          <td>backslash</td>
       </tr>
    </tbody>
@@ -138,7 +138,8 @@ Object Construction
 For each object type there is a corresponding constructor. Constructors typically take a flexible set of parameters to allow construction of objects with any initial value. MF objects are essentially arrays so they always take 0 or more parameters of the corresponding SF object type. A value of a given data type is created using the *new* keyword with the data type name. For instance:
 
 ```
-a = new SFVec3f (0, 1, 0);   // 'a' has a SFVec3f containing 0, 1, 0 b = new MFFloat (1, 2, 3, 4) // 'b' has a MFFloat containing 4 floats
+a = new SFVec3f (0, 1, 0);   // 'a' has a SFVec3f containing 0, 1, 0
+b = new MFFloat (1, 2, 3, 4) // 'b' has a MFFloat containing 4 floats
 ```
 
 Data Conversion
@@ -156,72 +157,74 @@ Combining objects of different types in a single expression or assignment statem
    <tbody>
       <tr>
          <td>**String**</td>
-         <td>- Combining a String with any number or boolean type produces a String
-            - Use parseInt () or parseFloat to convert a String to a number
+         <td>Combining a String with any number or boolean type produces a String.
+             Use parseInt () or parseFloat to convert a String to a number.
          </td>
       </tr>
       <tr>
          <td>**Number and boolean types**</td>
-         <td>- Assigning a number or boolean expression to a fixed variable (initializeOnly field, outputOnly fields, or inputOutput fields) of scalar type (SFBool, SFDouble, SFFloat, SFInt32, SFTime) converts to the type of the fixed variable
+         <td>Assigning a number or boolean expression to a fixed variable (initializeOnly field, outputOnly fields, or inputOutput fields) of scalar type (SFBool, SFDouble, SFFloat, SFInt32, SFTime) converts to the type of the fixed variable.
          </td>
       </tr>
       <tr>
-         <td>**Vector types**  
-            SFColor  
-            SFColorRGBA  
-            SFMatrix3d  
-            SFMatrix3f  
-            SFMatrix4d  
-            SFMatrix4f SFRotation  
-            SFVec2d  
-            SFVec2f  
-            SFVec3d  
-            SFVec3f  
-            SFVec3d  
+         <td>**Vector types**<br>  
+            SFColor<br>  
+            SFColorRGBA<br>  
+            SFMatrix3d<br>  
+            SFMatrix3f<br>  
+            SFMatrix4d<br>  
+            SFMatrix4f<br>
+            SFRotation<br>  
+            SFVec2d<br>  
+            SFVec2f<br>  
+            SFVec3d<br>  
+            SFVec3f<br>  
+            SFVec3d<br>  
             SFVec4f
          </td>
-         <td>- Only combine with like types
-            - Dereference (foo\[1\]) produces a value of number type
+         <td>Only combine with like types.<br>
+             Dereference (foo[1]) produces a value of number type.
          </td>
       </tr>
       <tr>
          <td>SFImage</td>
-         <td>- Assignment ('=') and selection ('.') are the only allowed operations
-            - Can only assign SFImage type
+         <td>Assignment ('=') and selection ('.') are the only allowed operations.<br>
+             Can only assign SFImage type.
          </td>
       </tr>
       <tr>
          <td>SFNode</td>
-         <td>- Assignment ('=') and selection ('.') are the only allowed operations
-            - Can only assign SFNode type
+         <td>Assignment ('=') and selection ('.') are the only allowed operations.<br>
+             Can only assign SFNode type.
          </td>
       </tr>
       <tr>
-         <td>**MF types** MFBool  
-            MFColor  
-            MFColorRGBA  
-            MFDouble  
-            MFFloat  
-            MFImage  
-            MFInt32  
-            MFMatrix3d  
-            MFMatrix3f  
-            MFMatrix4d  
-            MFMatrix4f  
-            MFNode  
-            MFRotation  
-            MFString  
-            MFTime  
-            MFVec2d  
-            MFVec2f  
-            MFVec3d  
-            MFVec3f  
-            MFVec4d  
+         <td>**MF types**<br>
+            MFBool<br>  
+            MFColor<br>  
+            MFColorRGBA<br>  
+            MFDouble<br>  
+            MFFloat<br>  
+            MFImage<br>  
+            MFInt32<br>  
+            MFMatrix3d<br>  
+            MFMatrix3f<br>  
+            MFMatrix4d<br>  
+            MFMatrix4f<br>  
+            MFNode<br>  
+            MFRotation<br>  
+            MFString<br>  
+            MFTime<br>  
+            MFVec2d<br>  
+            MFVec2f<br>  
+            MFVec3d<br>  
+            MFVec3f<br>  
+            MFVec4d<br>
             MFVec4f
          </td>
-         <td>- Only combine with like types
-            - Dereference (myArray\[3\]) produces the corresponding SF type.
-            - Dereferenced SF types follow same rules as normal SF types.
+         <td>Only combine with like types.<br>
+             Dereference (myArray\[3\]) produces the corresponding SF type.<br>
+             Dereferenced SF types follow same rules as normal SF types.
          </td>
       </tr>
    </tbody>
