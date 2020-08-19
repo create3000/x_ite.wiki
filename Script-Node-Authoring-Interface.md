@@ -156,18 +156,18 @@ Combining objects of different types in a single expression or assignment statem
    </thead>
    <tbody>
       <tr>
-         <td>**String**</td>
+         <td><b>String</b></td>
          <td>Combining a String with any number or boolean type produces a String.
              Use parseInt () or parseFloat to convert a String to a number.
          </td>
       </tr>
       <tr>
-         <td>**Number and boolean types**</td>
+         <td><b>Number and boolean types</b></td>
          <td>Assigning a number or boolean expression to a fixed variable (initializeOnly field, outputOnly fields, or inputOutput fields) of scalar type (SFBool, SFDouble, SFFloat, SFInt32, SFTime) converts to the type of the fixed variable.
          </td>
       </tr>
       <tr>
-         <td>**Vector types**<br>  
+         <td><b>Vector types</b><br>  
             SFColor<br>  
             SFColorRGBA<br>  
             SFMatrix3d<br>  
@@ -199,7 +199,7 @@ Combining objects of different types in a single expression or assignment statem
          </td>
       </tr>
       <tr>
-         <td>**MF types**<br>
+         <td><b>MF types</b><br>
             MFBool<br>  
             MFColor<br>  
             MFColorRGBA<br>  
@@ -223,7 +223,7 @@ Combining objects of different types in a single expression or assignment statem
             MFVec4f
          </td>
          <td>Only combine with like types.<br>
-             Dereference (myArray\[3\]) produces the corresponding SF type.<br>
+             Dereference (myArray[3]) produces the corresponding SF type.<br>
              Dereferenced SF types follow same rules as normal SF types.
          </td>
       </tr>
