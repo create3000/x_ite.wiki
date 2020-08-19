@@ -1,0 +1,1 @@
+[Getting Started](https://github.com/create3000/x_ite/wiki)
