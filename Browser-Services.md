@@ -90,42 +90,42 @@ Returns a browser property with the corresponding name.
    </thead>
    <tbody>
       <tr>
-         <td>ABSTRACT\_NODES</td>
+         <td>ABSTRACT_NODES</td>
          <td>Boolean</td>
          <td>The browser implementation supports the ability to describe each node type with interfaces that correspond to the abstract node types as defined in ISO/IEC 19775-1 in addition to the basic requirement to support the X3DBaseNode abstract type. This indicates that the browser supports at least Conformance Level 2.</td>
       </tr>
       <tr>
-         <td>CONCRETE\_NODES</td>
+         <td>CONCRETE_NODES</td>
          <td>Boolean</td>
          <td>The browser implementation supports the ability to describe each node type with interfaces that correspond to the concrete node types as defined in ISO/IEC 19775-1 in addition to the requirement to support all of the abstract types. This indicates that the browser supports at least Conformance Level 3.</td>
       </tr>
       <tr>
-         <td>EXTERNAL\_INTERACTIONS</td>
+         <td>EXTERNAL_INTERACTIONS</td>
          <td>Boolean</td>
          <td>This browser supports the additional services required by external interfaces. A browser provided to user code in internal interactions does not set this property.</td>
       </tr>
       <tr>
-         <td>PROTOTYPE\_CREATE</td>
+         <td>PROTOTYPE_CREATE</td>
          <td>Boolean</td>
          <td>The browser implementation supports the ability to dynamically create PROTO and EXTERNPROTO representations through service requests. The basic service capability only allows the ability to create instances of predefined PROTO structures read from a file format.</td>
       </tr>
       <tr>
-         <td>DOM\_IMPORT</td>
+         <td>DOM_IMPORT</td>
          <td>Boolean</td>
          <td>The browser implementation supports the importDocument service request.</td>
       </tr>
       <tr>
-         <td>XML\_ENCODING</td>
+         <td>XML_ENCODING</td>
          <td>Boolean</td>
          <td>The browser supports XML as a file format encoding.</td>
       </tr>
       <tr>
-         <td>CLASSIC\_VRML\_ENCODING</td>
+         <td>CLASSIC_VRML_ENCODING</td>
          <td>Boolean</td>
          <td>The browser supports the Classic VRML encoding.</td>
       </tr>
       <tr>
-         <td>BINARY\_ENCODING</td>
+         <td>BINARY_ENCODING</td>
          <td>Boolean</td>
          <td>The browser supports the binary file format encoding.</td>
       </tr>
@@ -286,11 +286,11 @@ Returns a rendering property with the corresponding name.
 
 Adds a browser *callback* function associated with *key,* where key can be of any type*.* The callback function is called when a browser event has been occurred. The signature of the callback function is *function (browserEvent)*, where browserEvent can be any value listed below:
 
-- X3DConstants .CONNECTION\_ERROR
-- X3DConstants .BROWSER\_EVENT
-- X3DConstants .INITIALIZED\_EVENT
-- X3DConstants .SHUTDOWN\_EVENT
-- X3DConstants .INITIALIZED\_ERROR
+- X3DConstants .CONNECTION_ERROR
+- X3DConstants .BROWSER_EVENT
+- X3DConstants .INITIALIZED_EVENT
+- X3DConstants .SHUTDOWN_EVENT
+- X3DConstants .INITIALIZED_ERROR
 
 ### void **removeBrowserCallback** (*key*)
 
