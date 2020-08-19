@@ -30,7 +30,7 @@ Supported Statements
 Supported Profiles
 ==================
 
-X\_ITE has achieved the [X3D Immersive Profile](http://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/immersive.html) support (which matches the VRML97 palette) verified by the X3D consortium at [web3d.org](http://www.web3d.org/).
+X\_ITE has achieved the [X3D Immersive Profile](http://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/immersive.html) support (which matches the VRML97 palette) verified by the X3D consortium at [web3d.org](http:/.html).
 
 Supported Components
 ====================
@@ -42,368 +42,367 @@ X\_ITE supports a limited set of nodes defined by the X3D specification. There a
 CADGeometry
 -----------
 
-- [CADAssembly](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry/cadassembly/)
-- [CADFace](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry/cadface/)
-- [CADLayer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry/cadlayer/)
-- [CADPart](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry/cadpart/)
-- [IndexedQuadSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry/indexedquadset/)
-- [QuadSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry/quadset/)
+- [CADAssembly](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry.html)
+- [CADFace](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry.html)
+- [CADLayer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry.html)
+- [CADPart](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry.html)
+- [IndexedQuadSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry.html)
+- [QuadSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cadgeometry.html)
 
 Core
 ----
 
-- [MetadataBoolean](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core/metadataboolean/)
-- [MetadataDouble](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core/metadatadouble/)
-- [MetadataFloat](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core/metadatafloat/)
-- [MetadataInteger](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core/metadatainteger/)
-- [MetadataSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core/metadataset/)
-- [MetadataString](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core/metadatastring/)
-- [WorldInfo](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core/worldinfo/)
+- [MetadataBoolean](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html)
+- [MetadataDouble](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html)
+- [MetadataFloat](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html)
+- [MetadataInteger](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html)
+- [MetadataSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html)
+- [MetadataString](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html)
+- [WorldInfo](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html)
 
 CubeMapTexturing
 ----------------
 
-- [ComposedCubeMapTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cubemaptexturing/composedcubemaptexture/)
-- [GeneratedCubeMapTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cubemaptexturing/generatedcubemaptexture/)
-- [ImageCubeMapTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cubemaptexturing/imagecubemaptexture/)
+- [ComposedCubeMapTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cubemaptexturing.html)
+- [GeneratedCubeMapTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cubemaptexturing.html)
+- [ImageCubeMapTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/cubemaptexturing.html)
 
 EnvironmentalEffects
 --------------------
 
-- [Background](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects/background/)
-- [Fog](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects/fog/)
-- [FogCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects/fogcoordinate/)
-- [LocalFog](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects/localfog/)
-- [TextureBackground](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects/texturebackground/)
+- [Background](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects.html)
+- [Fog](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects.html)
+- [FogCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects.html)
+- [LocalFog](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects.html)
+- [TextureBackground](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentaleffects.html)
 
 EnvironmentalSensor
 -------------------
 
-- [ProximitySensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentalsensor/proximitysensor/)
-- [TransformSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentalsensor/transformsensor/)
-- [VisibilitySensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentalsensor/visibilitysensor/)
+- [ProximitySensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentalsensor.html)
+- [TransformSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentalsensor.html)
+- [VisibilitySensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/environmentalsensor.html)
 
 EventUtilities
 --------------
 
-- [BooleanFilter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities/booleanfilter/)
-- [BooleanSequencer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities/booleansequencer/)
-- [BooleanToggle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities/booleantoggle/)
-- [BooleanTrigger](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities/booleantrigger/)
-- [IntegerSequencer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities/integersequencer/)
-- [IntegerTrigger](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities/integertrigger/)
-- [TimeTrigger](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities/timetrigger/)
+- [BooleanFilter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities.html)
+- [BooleanSequencer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities.html)
+- [BooleanToggle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities.html)
+- [BooleanTrigger](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities.html)
+- [IntegerSequencer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities.html)
+- [IntegerTrigger](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities.html)
+- [TimeTrigger](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/eventutilities.html)
 
 Followers
 ---------
 
-- [ColorChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/colorchaser/)
-- [ColorDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/colordamper/)
-- [CoordinateChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/coordinatechaser/)
-- [CoordinateDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/coordinatedamper/)
-- [OrientationChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/orientationchaser/)
-- [OrientationDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/orientationdamper/)
-- [PositionChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/positionchaser/)
-- [PositionChaser2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/positionchaser2d/)
-- [PositionDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/positiondamper/)
-- [PositionDamper2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/positiondamper2d/)
-- [ScalarChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/scalarchaser/)
-- [ScalarDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/scalardamper/)
-- [TexCoordChaser2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/texcoordchaser2d/)
-- [TexCoordDamper2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers/texcoorddamper2d/)
+- [ColorChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [ColorDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [CoordinateChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [CoordinateDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [OrientationChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [OrientationDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [PositionChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [PositionChaser2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [PositionDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [PositionDamper2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [ScalarChaser](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [ScalarDamper](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [TexCoordChaser2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
+- [TexCoordDamper2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/followers.html)
 
 Geometry2D
 ----------
 
-- [Arc2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d/arc2d/)
-- [ArcClose2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d/arcclose2d/)
-- [Circle2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d/circle2d/)
-- [Disk2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d/disk2d/)
-- [Polyline2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d/polyline2d/)
-- [Polypoint2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d/polypoint2d/)
-- [Rectangle2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d/rectangle2d/)
-- [TriangleSet2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d/triangleset2d/)
+- [Arc2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d.html)
+- [ArcClose2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d.html)
+- [Circle2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d.html)
+- [Disk2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d.html)
+- [Polyline2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d.html)
+- [Polypoint2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d.html)
+- [Rectangle2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d.html)
+- [TriangleSet2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry2d.html)
 
 Geometry3D
 ----------
 
-- [Box](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d/box/)
-- [Cone](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d/cone/)
-- [Cylinder](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d/cylinder/)
-- [ElevationGrid](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d/elevationgrid/)
-- [Extrusion](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d/extrusion/)
-- [IndexedFaceSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d/indexedfaceset/)
-- [Sphere](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d/sphere/)
+- [Box](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d.html)
+- [Cone](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d.html)
+- [Cylinder](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d.html)
+- [ElevationGrid](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d.html)
+- [Extrusion](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d.html)
+- [IndexedFaceSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d.html)
+- [Sphere](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geometry3d.html)
 
 Geospatial
 ----------
 
-- [GeoCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geocoordinate/)
-- [GeoElevationGrid](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geoelevationgrid/)
-- [GeoLOD](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geolod/)
-- [GeoLocation](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geolocation/)
-- [GeoMetadata](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geometadata/)
-- [GeoOrigin](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geoorigin/)
-- [GeoPositionInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geopositioninterpolator/)
-- [GeoProximitySensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geoproximitysensor/)
-- [GeoTouchSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geotouchsensor/)
-- [GeoTransform](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geotransform/)
-- [GeoViewpoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial/geoviewpoint/)
+- [GeoCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoElevationGrid](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoLOD](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoLocation](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoMetadata](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoOrigin](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoPositionInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoProximitySensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoTouchSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoTransform](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
+- [GeoViewpoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/geospatial.html)
 
 Grouping
 --------
 
-- [Group](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/grouping/group/)
-- [StaticGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/grouping/staticgroup/)
-- [Switch](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/grouping/switch/)
-- [Transform](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/grouping/transform/)
+- [Group](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/grouping.html)
+- [StaticGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/grouping.html)
+- [Switch](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/grouping.html)
+- [Transform](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/grouping.html)
 
 H-Anim
 ------
 
-- [HAnimDisplacer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim/hanimdisplacer/)
-- [HAnimHumanoid](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim/hanimhumanoid/)
-- [HAnimJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim/hanimjoint/)
-- [HAnimSegment](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim/hanimsegment/)
-- [HAnimSite](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim/hanimsite/)
+- [HAnimDisplacer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim.html)
+- [HAnimHumanoid](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim.html)
+- [HAnimJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim.html)
+- [HAnimSegment](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim.html)
+- [HAnimSite](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/h-anim.html)
 
 Interpolation
 -------------
 
-- [ColorInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/colorinterpolator/)
-- [CoordinateInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/coordinateinterpolator/)
-- [CoordinateInterpolator2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/coordinateinterpolator2d/)
-- [EaseInEaseOut](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/easeineaseout/)
-- [NormalInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/normalinterpolator/)
-- [OrientationInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/orientationinterpolator/)
-- [PositionInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/positioninterpolator/)
-- [PositionInterpolator2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/positioninterpolator2d/)
-- [ScalarInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/scalarinterpolator/)
-- [SplinePositionInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/splinepositioninterpolator/)
-- [SplinePositionInterpolator2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/splinepositioninterpolator2d/)
-- [SplineScalarInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/splinescalarinterpolator/)
-- [SquadOrientationInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation/squadorientationinterpolator/)
+- [ColorInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [CoordinateInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [CoordinateInterpolator2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [EaseInEaseOut](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [NormalInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [OrientationInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [PositionInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [PositionInterpolator2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [ScalarInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [SplinePositionInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [SplinePositionInterpolator2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [SplineScalarInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
+- [SquadOrientationInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interpolation.html)
 
 KeyDeviceSensor
 ---------------
 
-- [KeySensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/keydevicesensor/keysensor/)
-- [StringSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/keydevicesensor/stringsensor/)
+- [KeySensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/keydevicesensor.html)
+- [StringSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/keydevicesensor.html)
 
 Layering
 --------
 
-- [Layer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layering/layer/)
-- [LayerSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layering/layerset/)
-- [Viewport](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layering/viewport/)
+- [Layer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layering.html)
+- [LayerSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layering.html)
+- [Viewport](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layering.html)
 
 Layout
 ------
 
-- [Layout](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout/layout/)
-- [LayoutGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout/layoutgroup/)
-- [LayoutLayer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout/layoutlayer/)
-- [ScreenFontStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout/screenfontstyle/)
-- [ScreenGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout/screengroup/)
+- [Layout](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout.html)
+- [LayoutGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout.html)
+- [LayoutLayer](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout.html)
+- [ScreenFontStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout.html)
+- [ScreenGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/layout.html)
 
 Lighting
 --------
 
-- [DirectionalLight](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/lighting/directionallight/)
-- [PointLight](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/lighting/pointlight/)
-- [SpotLight](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/lighting/spotlight/)
+- [DirectionalLight](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/lighting.html)
+- [PointLight](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/lighting.html)
+- [SpotLight](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/lighting.html)
 
 Navigation
 ----------
 
-- [Billboard](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation/billboard/)
-- [Collision](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation/collision/)
-- [LOD](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation/lod/)
-- [NavigationInfo](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation/navigationinfo/)
-- [OrthoViewpoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation/orthoviewpoint/)
-- [Viewpoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation/viewpoint/)
-- [ViewpointGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation/viewpointgroup/)
+- [Billboard](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation.html)
+- [Collision](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation.html)
+- [LOD](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation.html)
+- [NavigationInfo](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation.html)
+- [OrthoViewpoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation.html)
+- [Viewpoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation.html)
+- [ViewpointGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/navigation.html)
 
 Networking
 ----------
 
-- [Anchor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking/anchor/)
-- [Inline](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking/inline/)
-- [LoadSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking/loadsensor/)
+- [Anchor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking.html)
+- [Inline](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking.html)
+- [LoadSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking.html)
 
 NURBS
 -----
 
-- [ContourPolyline2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/contourpolyline2d/)
-- [CoordinateDouble](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/coordinatedouble/)
-- [NurbsCurve](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbscurve/)
-- [NurbsCurve2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbscurve2d/)
-- [NurbsOrientationInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbsorientationinterpolator/)
-- [NurbsPatchSurface](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbspatchsurface/)
-- [NurbsPositionInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbspositioninterpolator/)
-- [NurbsSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbsset/)
-- [NurbsSurfaceInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbssurfaceinterpolator/)
-- [NurbsSweptSurface](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbssweptsurface/)
-- [NurbsSwungSurface](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbsswungsurface/)
-- [NurbsTextureCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs/nurbstexturecoordinate/)
+- [ContourPolyline2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [CoordinateDouble](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsCurve](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsCurve2D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsOrientationInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsPatchSurface](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsPositionInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsSurfaceInterpolator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsSweptSurface](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsSwungSurface](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
+- [NurbsTextureCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/nurbs.html)
 
 ParticleSystems
 ---------------
 
-- [BoundedPhysicsModel](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/boundedphysicsmodel/)
-- [ConeEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/coneemitter/)
-- [ExplosionEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/explosionemitter/)
-- [ForcePhysicsModel](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/forcephysicsmodel/)
-- [ParticleSystem](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/particlesystem/)
-- [PointEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/pointemitter/)
-- [PolylineEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/polylineemitter/)
-- [SurfaceEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/surfaceemitter/)
-- [VolumeEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/volumeemitter/)
-- [WindPhysicsModel](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems/windphysicsmodel/)
+- [BoundedPhysicsModel](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
+- [ConeEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
+- [ExplosionEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
+- [ForcePhysicsModel](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
+- [ParticleSystem](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
+- [PointEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
+- [PolylineEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
+- [SurfaceEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
+- [VolumeEmitter](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
+- [WindPhysicsModel](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/particlesystems.html)
 
 Picking
 -------
 
-- [LinePickSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking/linepicksensor/)
-- [PickableGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking/pickablegroup/)
-- [PointPickSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking/pointpicksensor/)
-- [PrimitivePickSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking/primitivepicksensor/)
-- [VolumePickSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking/volumepicksensor/)
+- [LinePickSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking.html)
+- [PickableGroup](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking.html)
+- [PointPickSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking.html)
+- [PrimitivePickSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking.html)
+- [VolumePickSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/picking.html)
 
 PointingDeviceSensor
 --------------------
 
-- [CylinderSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingdevicesensor/cylindersensor/)
-- [PlaneSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingdevicesensor/planesensor/)
-- [SphereSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingdevicesensor/spheresensor/)
-- [TouchSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingdevicesensor/touchsensor/)
+- [CylinderSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingdevicesensor.html)
+- [PlaneSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingdevicesensor.html)
+- [SphereSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingdevicesensor.html)
+- [TouchSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingdevicesensor.html)
 
 ProjectiveTextureMapping
 ------------------------
 
-- [TextureProjectorParallel](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/projectivetexturemapping/textureprojectorparallel/)
-- [TextureProjectorPerspective](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/projectivetexturemapping/textureprojectorperspective/)
+- [TextureProjectorParallel](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/projectivetexturemapping.html)
+- [TextureProjectorPerspective](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/projectivetexturemapping.html)
 
 Rendering
 ---------
 
-- [ClipPlane](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/clipplane/)
-- [Color](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/color/)
-- [ColorRGBA](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/colorrgba/)
-- [Coordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/coordinate/)
-- [IndexedLineSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/indexedlineset/)
-- [IndexedTriangleFanSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/indexedtrianglefanset/)
-- [IndexedTriangleSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/indexedtriangleset/)
-- [IndexedTriangleStripSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/indexedtrianglestripset/)
-- [LineSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/lineset/)
-- [Normal](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/normal/)
-- [PointSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/pointset/)
-- [TriangleFanSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/trianglefanset/)
-- [TriangleSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/triangleset/)
-- [TriangleStripSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering/trianglestripset/)
+- [ClipPlane](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [Color](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [ColorRGBA](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [Coordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [IndexedLineSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [IndexedTriangleFanSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [IndexedTriangleSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [IndexedTriangleStripSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [LineSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [Normal](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [PointSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [TriangleFanSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [TriangleSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
+- [TriangleStripSet](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rendering.html)
 
 RigidBodyCollection
 -------------------
 
-- [BallJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/balljoint/)
-- [CollidableOffset](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/collidableoffset/)
-- [CollidableShape](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/collisioncollection/)
-- [CollisionCollection](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/collisioncollection/)
-- [CollisionSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/collisionsensor/)
-- [CollisionSpace](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/collisionspace/)
-- [Contact](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/contact/)
-- [DoubleAxisHingeJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/doubleaxishingejoint/)
-- [RigidBody](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/rigidbody/)
-- [RigidBodyCollection](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/rigidbodycollection/)
-- [SingleAxisHingeJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/singleaxishingejoint/)
-- [SliderJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics/sliderjoint/)
+- [BallJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [CollidableOffset](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [CollidableShape](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [CollisionCollection](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [CollisionSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [CollisionSpace](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [Contact](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [DoubleAxisHingeJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [RigidBody](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [RigidBodyCollection](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [SingleAxisHingeJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
+- [SliderJoint](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/rigidbodyphysics.html)
 
 Scripting
 ---------
 
-- [Script](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/scripting/script/)
+- [Script](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/scripting.html)
 
 Shaders
 -------
 
-- [ComposedShader](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders/composedshader/)
-- [FloatVertexAttribute](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders/floatvertexattribute/)
-- [Matrix3VertexAttribute](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders/matrix3vertexattribute/)
-- [Matrix4VertexAttribute](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders/matrix4vertexattribute/)
-- [ShaderPart](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders/shaderpart/)
+- [ComposedShader](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders.html)
+- [FloatVertexAttribute](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders.html)
+- [Matrix3VertexAttribute](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders.html)
+- [Matrix4VertexAttribute](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders.html)
+- [ShaderPart](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shaders.html)
 
 Shape
 -----
 
-- [Appearance](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape/appearance/)
-- [FillProperties](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape/fillproperties/)
-- [LineProperties](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape/lineproperties/)
-- [Material](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape/material/)
-- [PointProperties](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape/pointproperties/)
-- [Shape](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape/shape/)
-- [TwoSidedMaterial](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape/twosidedmaterial/)
+- [Appearance](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape.html)
+- [FillProperties](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape.html)
+- [LineProperties](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape.html)
+- [Material](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape.html)
+- [PointProperties](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape.html)
+- [Shape](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape.html)
+- [TwoSidedMaterial](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape.html)
 
 Sound
 -----
 
-- [AudioClip](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/sound/audioclip/)
-- [Sound](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/sound/sound/)
+- [AudioClip](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/sound.html)
+- [Sound](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/sound.html)
 
 Text
 ----
 
-- [FontStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/text/fontstyle/)
-- [Text](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/text/text/)
+- [FontStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/text.html)
+- [Text](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/text.html)
 
 Texturing
 ---------
 
-- [ImageTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/imagetexture/)
-- [MovieTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/movietexture/)
-- [MultiTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/multitexture/)
-- [MultiTextureCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/multitexturecoordinate/)
-- [MultiTextureTransform](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/multitexturetransform/)
-- [PixelTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/pixeltexture/)
-- [TextureCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/texturecoordinate/)
-- [TextureCoordinateGenerator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/texturecoordinategenerator/)
-- [TextureProperties](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/textureproperties/)
-- [TextureTransform](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing/texturetransform/)
+- [ImageTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
+- [MovieTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
+- [MultiTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
+- [MultiTextureCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
+- [MultiTextureTransform](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
+- [PixelTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
+- [TextureCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
+- [TextureCoordinateGenerator](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
+- [TextureProperties](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
+- [TextureTransform](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html)
 
 Texturing3D
 -----------
 
-- [ComposedTexture3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d/composedtexture3d/)
-- [ImageTexture3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d/imagetexture3d/)
-- [PixelTexture3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d/pixeltexture3d/)
-- [TextureCoordinate3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d/texturecoordinate3d/)
-- [TextureCoordinate4D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d/texturecoordinate4d/)
-- [TextureTransform3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d/texturetransform3d/)
-- [TextureTransformMatrix3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d/texturetransformmatrix3d/)
+- [ComposedTexture3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d.html)
+- [ImageTexture3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d.html)
+- [PixelTexture3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d.html)
+- [TextureCoordinate3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d.html)
+- [TextureCoordinate4D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d.html)
+- [TextureTransform3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d.html)
+- [TextureTransformMatrix3D](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing3d.html)
 
 Time
 ----
 
-- [TimeSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/time/timesensor/)
+- [TimeSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/time.html)
 
 VolumeRendering
 ---------------
 
-- [BlendedVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/blendedvolumestyle/)
-- [BoundaryEnhancementVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/boundaryenhancementvolumestyle/)
-- [CartoonVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/cartoonvolumestyle/)
-- [ComposedVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/composedvolumestyle/)
-- [EdgeEnhancementVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/edgeenhancementvolumestyle/)
-- [IsoSurfaceVolumeData](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/isosurfacevolumedata/)
-- [OpacityMapVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/opacitymapvolumestyle/)
-- [ProjectionVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/projectionvolumestyle/)
-- [SegmentedVolumeData](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/segmentedvolumedata/)
-- [ShadedVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/shadedvolumestyle/)
-- [SilhouetteEnhancementVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/silhouetteenhancementvolumestyle/)
-- [ToneMappedVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/tonemappedvolumestyle/)
-- [VolumeData](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering/volumedata/)
+- [BlendedVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [BoundaryEnhancementVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [CartoonVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [ComposedVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [EdgeEnhancementVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [IsoSurfaceVolumeData](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [OpacityMapVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [ProjectionVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [SegmentedVolumeData](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [ShadedVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [SilhouetteEnhancementVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [ToneMappedVolumeStyle](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
+- [VolumeData](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/volumerendering.html)
 
 X\_ITE
 ------
 
-- [BlendMode](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/x_ite/blendmode/)
-
+- [BlendMode](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/x_ite.html)
