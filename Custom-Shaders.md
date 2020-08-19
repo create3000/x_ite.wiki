@@ -388,13 +388,13 @@ A ComposedShader defines a number of special variables for the various shader st
    <tbody>
       <tr>
          <td>uniform float</td>
-         <td>x3d\_LogarithmicFarFactor1\_2</td>
+         <td>x3d_LogarithmicFarFactor1_2</td>
          <td>this is a uniform value for logarithmic depth buffer computed as 1.0 / log2 (farplane + 1.0).</td>
       </tr>
       <tr>
          <td>uniform int</td>
-         <td>x3d\_GeometryType</td>
-         <td>x3d\_Points, x3d\_Lines, x3d\_Geometry2D, x3d_Geometry3D</td>
+         <td>x3d_GeometryType</td>
+         <td>x3d_Points, x3d_Lines, x3d_Geometry2D, x3d_Geometry3D</td>
       </tr>
       <tr>
          <td colspan="3">- - - - - -
