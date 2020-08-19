@@ -64,7 +64,7 @@ Open Source CDN, free, fast, and reliable.
 WordPress Plug-In
 =================
 
-WordPress user can use our plug-in to embed X\_ITE into their web page.
+WordPress users can use our plug-in to embed X\_ITE into their web page.
 
 [Download WordPress plug-in](https://github.com/create3000/x_ite-wordpress/raw/latest/dist/x_ite.zip)
 
