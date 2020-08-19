@@ -1,16 +1,16 @@
-GitHub Projects
+**GitHub Projects**
 
 * [X_ITE](https://github.com/create3000/x_ite)
 * [Titania](https://github.com/create3000/titania)
 
-X_ITE Quick Links
+**X_ITE Quick Links**
 
 * [Getting Started](https://github.com/create3000/x_ite/wiki)
 * [Custom Shaders](https://github.com/create3000/x_ite/wiki/Custom-Shaders)
 * [ECMAScript Object and Function Definitions](https://github.com/create3000/x_ite/wiki/ECMAScript-Object-and-Function-Definitions)
 * [Issues](https://github.com/create3000/x_ite/issues)
 
-X3D International Standards
+**X3D International Standards**
 
 Titania and X_ITE are based on the X3D International Standards and this standard is available online at [web3d.org](http://web3d.org/).
 
@@ -19,7 +19,7 @@ Titania and X_ITE are based on the X3D International Standards and this standard
 * [Node Index](http://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/nodeIndex.html)
 * [JavaScript Reference](http://www.web3d.org/documents/specifications/19777-1/V3.0/Part1/functions.html)
 
-X3D Examples
+**X3D Examples**
 
 * [Basic Examples Archive](http://www.web3d.org/x3d/content/examples/Basic/)
 * [Basic, Student Projects](http://www.web3d.org/x3d/content/examples/Basic/StudentProjects/)
