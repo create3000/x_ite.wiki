@@ -38,7 +38,7 @@ Bug fixes
 X\_ITE v4.6.7 released
 ======================
 
-*Leipzig, 10th November 2019*: With this version we implement the [PointProperties](http://create3000.de/users-guide/components/shape/pointproperties/) node, the first node from the upcoming X3D V4 standard, which will be available next year.
+*Leipzig, 10th November 2019*: With this version we implement the PointProperties node, the first node from the upcoming X3D V4 standard, which will be available next year.
 
 New features
 ------------
@@ -224,7 +224,7 @@ X\_ITE v4.5.1 released
 X\_ITE v4.5.0 released
 ======================
 
-*Leipzig, 14th April 2019:* With this version we implemented [MultiTexture](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html#MultiTexture), [MultiTextureTransform](hhttps://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html#MultiTextureTransform), and [MultiTextureCoordinate](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/texturing.html#MultiTextureCoordinate) and also [FillProperties](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/shape.html#FillProperties) is now working.
+*Leipzig, 14th April 2019:* With this version we implemented MultiTexture, MultiTextureTransform, and MultiTextureCoordinate and also FillProperties is now working.
 
 New features
 ------------
@@ -246,7 +246,7 @@ Bug fixes
 X\_ITE v4.4.7 released
 ======================
 
-*Leipzig, 3rd April 2019:* This version comes with a fresh implementation of the [TextureCoordinateGenerator](http://create3000.de/users-guide/components/texturing/texturecoordinategenerator/) node and we could make the VisibilitySensor more precise.
+*Leipzig, 3rd April 2019:* This version comes with a fresh implementation of the TextureCoordinateGenerator node and we could make the VisibilitySensor more precise.
 
 New features
 ------------
@@ -257,7 +257,7 @@ New features
 X\_ITE v4.4.6 released
 ======================
 
-*Leipzig, 25th March 2019:* This version comes with the first nodes from the Picking component. We implemented [LinePickSensor](http://create3000.de/users-guide/components/picking/linepicksensor/), [PickableGroup](http://create3000.de/users-guide/components/picking/pickablegroup/), [PointPickSensor](http://create3000.de/users-guide/components/picking/pointpicksensor/), [PrimitivePickSensor](http://create3000.de/users-guide/components/picking/primitivepicksensor/), and [VolumePickSensor](http://create3000.de/users-guide/components/picking/volumepicksensor/), which are fully implemented.
+*Leipzig, 25th March 2019:* This version comes with the first nodes from the Picking component. We implemented LinePickSensor, PickableGroup, PointPickSensor, PrimitivePickSensor, and VolumePickSensor, which are fully implemented.
 
 New features
 ------------
@@ -295,7 +295,7 @@ Bug fixes
 X\_ITE v4.4.3 released
 ======================
 
-*Leipzig, 11th March 2019:* Fixed a bug in BlendMode and there is a new page where you can online [edit the BlendMode](http://create3000.de/webgl/x3d-visual-blend-mode-editor/).
+*Leipzig, 11th March 2019:* Fixed a bug in BlendMode and there is a new page where you can online edit the BlendMode.
 
 Bug fixes
 ---------
@@ -305,7 +305,7 @@ Bug fixes
 X\_ITE v4.4.2 released
 ======================
 
-*Leipzig, 24th February 2019:* We could fix some small bugs and now the [TransformSensor](http://create3000.de/users-guide/components/environmentalsensor/transformsensor/) is fully implemented. The version number is now displayed in the Context Menu.
+*Leipzig, 24th February 2019:* We could fix some small bugs and now the TransformSensor is fully implemented. The version number is now displayed in the Context Menu.
 
 New features
 ------------
@@ -336,7 +336,7 @@ Bug fixes
 X\_ITE v4.4.0 released
 ======================
 
-*Leipzig, 4th February 2019:* Small bug fixes and small optimizations makes this version as stable as ever before. We also could now implement the [FogCoordinate](http://create3000.de/users-guide/components/environmentaleffects/fogcoordinate/) node.
+*Leipzig, 4th February 2019:* Small bug fixes and small optimizations makes this version as stable as ever before. We also could now implement the FogCoordinate node.
 
 New features
 ------------
@@ -352,7 +352,7 @@ Bug fixes
 X\_ITE v4.2.17 released
 =======================
 
-*Leipzig, 26th January 2019:* With this version we release the first version of the [H-Anim component](http://create3000.de/users-guide/components/#h-anim). The H-Anim component is automatically included when a profile or component statement matches »H-Anim«.
+*Leipzig, 26th January 2019:* With this version we release the first version of the H-Anim component. The H-Anim component is automatically included when a profile or component statement matches »H-Anim«.
 
 New features
 ------------
@@ -362,7 +362,7 @@ New features
 X\_ITE v4.2.16 released
 =======================
 
-*Leipzig, 16th January 2019:* With this version we release the first version of the [NURBS component](http://create3000.de/users-guide/components/#nurbs). The NURBS component is automatically included when a profile or component statement matches »NURBS«.
+*Leipzig, 16th January 2019:* With this version we release the first version of the NURBS component. The NURBS component is automatically included when a profile or component statement matches »NURBS«.
 
 New features
 ------------
@@ -387,7 +387,7 @@ Bug fixes
 X\_ITE v4.2.14 released
 =======================
 
-*Leipzig, 16th December 2018:* This version implements the [StringSensor](http://create3000.de/users-guide/components/keydevicesensor/stringsensor/) from the KeyDeviceSensor component and we found a really phat bug in X3DComposedGeometryNode normal generation, which affects TriangleSet, IndexedTriangleSet, QuadSet, and so on. We also tested X\_ITE against [http://x3dgraphics.com/examples/X3dForWebAuthors/index.html/index.html](http://x3dgraphics.com/examples/X3dForWebAuthors/index.html) and fixed all bugs found.
+*Leipzig, 16th December 2018:* This version implements the StringSensor from the KeyDeviceSensor component and we found a really phat bug in X3DComposedGeometryNode normal generation, which affects TriangleSet, IndexedTriangleSet, QuadSet, and so on. We also tested X\_ITE against http://x3dgraphics.com/examples/X3dForWebAuthors/index.html/index.html and fixed all bugs found.
 
 New features
 ------------
@@ -408,9 +408,9 @@ X\_ITE v4.2.13 released
 
 *Leipzig, 6th December 2018:* SFVec2f/d, SFVec3f/d, SFVec4f/d have now new functions. These are multVec, divVec, distance, and lerp. Have a look at:
 
-- [SFVec2f/d Object](http://create3000.de/users-guide/ecmascript-object-and-function-definitions/field-services-and-objects/#sfvec2d-sfvec2f-object)
-- [SFVec3f/d Object](http://create3000.de/users-guide/ecmascript-object-and-function-definitions/field-services-and-objects/#sfvec3d-sfvec3f-object)
-- [SFVec4f/d Object](http://create3000.de/users-guide/ecmascript-object-and-function-definitions/field-services-and-objects/#sfvec4d-sfvec4f-object)
+- SFVec2f/d Object
+- SFVec3f/d Object
+- SFVec4f/d Object
 
 for more information. Additionally we tested X\_ITE against <http://www.web3d.org/x3d/content/examples/Basic/index.html> and fixed the bugs we found.
 
@@ -566,7 +566,7 @@ Bug fixes
 X\_ITE v4.2.4 released
 ======================
 
-*Leipzig, 9th July 2018:* This version is primarily a bug fix version. There are also new examples online for [ScalarChaser](http://create3000.de/users-guide/components/followers/scalarchaser/), and [IndexedTriangleFanSet](http://create3000.de/users-guide/components/rendering/indexedtrianglefanset/).
+*Leipzig, 9th July 2018:* This version is primarily a bug fix version. There are also new examples online for ScalarChaser, and IndexedTriangleFanSet.
 
 Bug fixes
 ---------
@@ -577,7 +577,7 @@ Bug fixes
 X\_ITE v4.2.3 released
 ======================
 
-*Leipzig, 7th July 2018:* This version is primarily a bug fix version. There are also new examples online for [PointSet](http://create3000.de/users-guide/components/rendering/pointset/), and [IndexedLineSet](http://create3000.de/users-guide/components/rendering/indexedlineset/).
+*Leipzig, 7th July 2018:* This version is primarily a bug fix version. There are also new examples online for PointSet, and IndexedLineSet.
 
 Bug fixes
 ---------
@@ -613,7 +613,7 @@ Bug fixes
 X\_ITE v4.2.0 released
 ======================
 
-[DirectionalLight](http://create3000.de/users-guide/components/lighting/directionallight/), [SpotLight](http://create3000.de/users-guide/components/lighting/spotlight/), and [PointLight](http://create3000.de/users-guide/components/lighting/pointlight/) are now able to cast shadows. Let’s details them. A directional light is when light rays are parallel. A bit like when you look at the sun rays on the left. It mostly behaves like a light source very far from us. A spot light is when light rays seems to originate from a single point, and spreads outward in a coned direction, like in a dance club. To enable the shadow casting on a light, just adjust *shadowIntensity* of the light.
+DirectionalLight, SpotLight, and PointLight are now able to cast shadows. Let’s details them. A directional light is when light rays are parallel. A bit like when you look at the sun rays on the left. It mostly behaves like a light source very far from us. A spot light is when light rays seems to originate from a single point, and spreads outward in a coned direction, like in a dance club. To enable the shadow casting on a light, just adjust *shadowIntensity* of the light.
 
 ```
 <pre class="lang:x3d decode:true">X3DLightNode {
@@ -627,7 +627,7 @@ X\_ITE v4.2.0 released
 
 You can tune the *shadowIntensity*. It is the intensity of the shadow. 0 means no shadow, 1 means pure black shadow.
 
-[![x_ite-dymamic-shadows ](../../uploads/2017/08/x_ite-dymamic-shadows.png "[Tags]")  ](http://create3000.de/wp-content/uploads/2017/08/x_ite-dymamic-shadows.png)<small class="small">Dynamic shadows in X\_ITE</small>
+![x_ite-dymamic-shadows   ](http://create3000.de/wp-content/uploads/2017/08/x_ite-dymamic-shadows.png)<small class="small">Dynamic shadows in X\_ITE</small>
 
 X\_ITE v4.1.7 released
 ======================
@@ -644,7 +644,7 @@ Bug fixes
 X\_ITE v4.1.6 released
 ======================
 
-*Leipzig, 24th May 2018:* Thank's to [Ammo (Bullet) physics engine](https://github.com/kripken/ammo.js/) we have implemented a lot of new nodes of the [RigidBodyPhysics component](http://create3000.de/users-guide/components/#rigidbodyphysics). Most of the documentation pages of this component have a live example for this node. The component is realized as plug-in which can be include right after the x\_ite.js script tag.
+*Leipzig, 24th May 2018:* Thank's to Ammo (Bullet) physics engine we have implemented a lot of new nodes of the RigidBodyPhysics component. Most of the documentation pages of this component have a live example for this node. The component is realized as plug-in which can be include right after the x\_ite.js script tag.
 
 ```
 <pre class="lang:xhtml decode:true"><link rel="stylesheet" type="text/css" href="http://code.create3000.de/x_ite/4.1.6/dist/x_ite.css"/>
@@ -656,7 +656,7 @@ X\_ITE v4.1.6 released
 New Features
 ------------
 
-- [RigidBodyPhysics component](http://create3000.de/users-guide/components/#rigidbodyphysics)
+- RigidBodyPhysics component
 
 X\_ITE v4.1.5 released
 ======================
@@ -685,12 +685,12 @@ Bug Fixes
 X\_ITE v4.1.4 released
 ======================
 
-*Leipzig, 11th January 2018:* We finally released version 4.1.4 now. X\_ITE has become a huge change in the shader specification. It is now even more like GLSL. There are new uniform variables *x3d\_LightSourceParameters, x3d\_MaterialParameters,* and *x3d\_FogParameters.* Old shaders are fully compatible with this version, although old shader light and material uniforms are depreciated. For more information have a look at [http://create3000.de/x\_ite/custom-shaders/](http://create3000.de/x_ite/custom-shaders/).
+*Leipzig, 11th January 2018:* We finally released version 4.1.4 now. X\_ITE has become a huge change in the shader specification. It is now even more like GLSL. There are new uniform variables *x3d\_LightSourceParameters, x3d\_MaterialParameters,* and *x3d\_FogParameters.* Old shaders are fully compatible with this version, although old shader light and material uniforms are depreciated. For more information have a look at http://create3000.de/x\_ite/custom-shaders/.
 
 X\_ITE v4.1.3 released
 ======================
 
-*Leipzig, 25th December 2017:* There is now the new [BlendMode](http://create3000.de/users-guide/components/x_ite/blendmode/) node in X\_ITE available, which gives X3D authors the ability to specify the WebGL blend modes for a node. The node is a X3DAppearance child node and can be assigned the the new *blendMode* field of a Appearance node. Shader authors have now more control over particle systems, there are three new build in variables available in shaders: *x3d\_ParticleId, x3d\_ParticleLife, x3d\_ParticleElapsedTime, x3d\_ParticlePosition.* For more information have a look at [http://create3000.de/x\_ite/custom-shaders/](http://create3000.de/x_ite/custom-shaders/).
+*Leipzig, 25th December 2017:* There is now the new BlendMode node in X\_ITE available, which gives X3D authors the ability to specify the WebGL blend modes for a node. The node is a X3DAppearance child node and can be assigned the the new *blendMode* field of a Appearance node. Shader authors have now more control over particle systems, there are three new build in variables available in shaders: *x3d\_ParticleId, x3d\_ParticleLife, x3d\_ParticleElapsedTime, x3d\_ParticlePosition.* For more information have a look at http://create3000.de/x\_ite/custom-shaders/.
 
 X\_ITE v4.1.2 released
 ======================
@@ -751,7 +751,7 @@ New Features and Bug Fixes
 - The X3DCanvas element can now be styled in IE, this is important if the fallback is visible.
 - Fixed font kerning in some cases.
 - X3D functions for external browser are now called when scenes are loaded.
-- Fixed bug in normalizeVelocity if keyVelocity is 0. See [SplineScalarInterpolator](http://create3000.de/users-guide/components/interpolation/splinescalarinterpolator/).
+- Fixed bug in normalizeVelocity if keyVelocity is 0. See SplineScalarInterpolator.
 - Fixed bug with LoadSensor if an X3DUrlObject is created from Script.
 - Fixed event processing from ShaderPart url field.
 - Fixed BooleanFilter inputFalse output.
@@ -763,7 +763,7 @@ New Features and Bug Fixes
 Cobweb 3.3 Released
 ===================
 
-*Leipzig, 15th August 2017:* Accessing the external browser has changed a little. The *elements* callback has been removed from the arguments of the callback functions, which are passed to the X3D function. See [Accessing the External Browser](http://create3000.de/cobweb/accessing-the-external-browser/) for further details.
+*Leipzig, 15th August 2017:* Accessing the external browser has changed a little. The *elements* callback has been removed from the arguments of the callback functions, which are passed to the X3D function. See Accessing the External Browser for further details.
 
 There are new URL's for cobweb.min.js and cobweb.css. Use the following locations now.
 
@@ -812,9 +812,9 @@ Cobweb 3.1 Released
 Cobweb 3.0 Released
 ===================
 
-*Leipzig, 12th April 2017:* We finally released version 3.0 now. All fields derived from X3DArrayField have now two new functions *»push«* and *»unshift«* which operate like the corresponding JavaScript Array functions. All fields derived from X3DField have now a new function *»equals«* which makes it easy to compare two field values. The XMLParser was reworked and is now more secure and several issues are fixed. And last but not least we are proud to announce that prototypes do completely work now with [XMTML DOM Integration](http://create3000.de/x_ite/xhtml-dom-integration/).
+*Leipzig, 12th April 2017:* We finally released version 3.0 now. All fields derived from X3DArrayField have now two new functions *»push«* and *»unshift«* which operate like the corresponding JavaScript Array functions. All fields derived from X3DField have now a new function *»equals«* which makes it easy to compare two field values. The XMLParser was reworked and is now more secure and several issues are fixed. And last but not least we are proud to announce that prototypes do completely work now with XMTML DOM Integration.
 
-[![x_ite-dymamic-shadows ](http://www.create3000.de/wp-content/uploads/2017/08/mountains.jpg "[Tags]")](http://www.create3000.de/wp-content/uploads/2017/08/mountains.jpg)  
+![x_ite-dymamic-shadows ](http://www.create3000.de/wp-content/uploads/2017/08/mountains.jpg)  
 <small>New Shader Example »Mountains«</small>
 
 New Features and Bug Fixes
