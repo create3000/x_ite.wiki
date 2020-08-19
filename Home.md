@@ -7,7 +7,7 @@ X3D is an ISO-ratified, royalty-free open standards file format and run-time arc
 
 X\_ITE supports custom shaders, clip planes, reflection mapping, script nodes, prototyping capabilities and event driven programming to provide you with an improved quality level of virtual effects and tools ready for the Internet.
 
-**Developer note:** Now, X\_ITE runs in fresh installs of Google Chrome, Chromium, Firefox, Microsoft Edge, Opera, and Safari. X\_ITE uses functions from the new JavaScript 6 standard, this standard becomes more and more popular and is either now available on your desktop computer or on your modern smart-phone.
+**Developer note:** Now, X\_ITE runs in fresh installs of Google Chrome, Chromium, Firefox, Safari, Opera, and Microsoft Edge. X\_ITE uses functions from the new JavaScript 6 standard, this standard becomes more and more popular and is either now available on your desktop computer or on your modern smart-phone.
 
 If you ever get in trouble, please [file a bug](https://github.com/create3000/x_ite/issues).
 
