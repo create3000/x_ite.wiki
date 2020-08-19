@@ -75,8 +75,6 @@ Installation
 2. Install and activate the plugin on the Plugins page.
 3. Add shortcode `\[ X3DCanvas src="https://cdn.rawgit.com/create3000/Library/master/Examples/X\_ITE/info.x3d" class="x\_ite-browser"\]` to page or post content.
 
-[![x_ite-plugin ](../../uploads/2017/08/x_ite-plugin.png "[Tags]")](http://create3000.de/wp-content/uploads/2017/08/x_ite-plugin.png)
-
 Embedding X\_ITE within a Web Page
 ==================================
 
@@ -217,8 +215,6 @@ X\_ITE is designed to provide access to a browser and its contained scene graph 
 
 XHTML DOM Integration
 =====================
-
-![x_ite-plugin ](http://www.create3000.de/wp-content/uploads/2017/08/i-have-seen-the-future-is-in-my-browser.png "[Tags]")
 
 XHTML DOM integration allows you to integrate 3D content seamlessly into your webpage, with just a JavaScript file included the scene can be written directly into the XHTML markup. There are no further plug-ins needed anymore.
 
