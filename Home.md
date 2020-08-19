@@ -36,8 +36,8 @@ GitCDN serves raw files directly from GitHub with proper Content-Type headers an
 **Snipped:**
 
 ```
-<link rel="stylesheet" type="text/css" href="https://rawcdn.githack.com/create3000/x_ite/[X_ITE_VERSION]/dist/x_ite.css"/>
-<script type="text/javascript" src="https://rawcdn.githack.com/create3000/x_ite/[X_ITE_VERSION]/dist/x_ite.min.js"></script>
+<link rel="stylesheet" type="text/css" href="https://rawcdn.githack.com/create3000/x_ite/latest/dist/x_ite.css"/>
+<script type="text/javascript" src="https://rawcdn.githack.com/create3000/x_ite/latest/dist/x_ite.min.js"></script>
 ```
 
 ### Latest Stable Version
@@ -57,8 +57,8 @@ Open Source CDN, free, fast, and reliable.
 **Snipped:**
 
 ```
-<pre class="lang:xhtml decode:true"><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/create3000/x_ite@[X_ITE_VERSION]/dist/x_ite.css"/>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/create3000/x_ite@[X_ITE_VERSION]/dist/x_ite.min.js"></script>
+<pre class="lang:xhtml decode:true"><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/create3000/x_ite@latest/dist/x_ite.css"/>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/create3000/x_ite@latest/dist/x_ite.min.js"></script>
 ```
 
 WordPress Plug-In
@@ -86,8 +86,8 @@ The HTML5 page is quite easy to create, the HTML5 code below shows you the minim
 <html>
   <head>
     <meta charset="utf-8"/>
-    <link rel="stylesheet" type="text/css" href="https://code.create3000.de/x_ite/[X_ITE_VERSION]/dist/x_ite.css"/>
-    <script type="text/javascript" src="https://code.create3000.de/x_ite/[X_ITE_VERSION]/dist/x_ite.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://code.create3000.de/x_ite/latest/dist/x_ite.css"/>
+    <script type="text/javascript" src="https://code.create3000.de/x_ite/latest/dist/x_ite.min.js"></script>
     <style type="text/css">
 X3DCanvas {
   width: 768px;
