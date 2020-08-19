@@ -12,13 +12,12 @@ Since April 2016 **Chrome** supports all WebGL and JavaScript ES 6 features requ
 **Firefox** as the first browser that supports everything X\_ITE needs and is extensively tested since years. We have full support for Firefox.  
 <https://www.mozilla.org/firefox/products/>
 
-**Opera** uses the same rendering engine used by Safari and Chrome and is therefore fully supported since April 2016. Always use the latest version of Opera to make your Internet experience more secure and enjoyable.  
-<https://www.opera.com/>  
-</span>
-
 **Safari** has excellent support for WebGL and JavaScript ES 6 and is as much popular as other browsers especially on MacOS X. Keep your Mac up to date to have the best experience we can give.  
 <https://www.apple.com/safari/>
 
+**Opera** uses the same rendering engine used by Safari and Chrome and is therefore fully supported since April 2016. Always use the latest version of Opera to make your Internet experience more secure and enjoyable.  
+<https://www.opera.com/>  
+</span>
 Starting with Windows 10 X\_ITE runs fine in **Microsoft Edge** and is fully supported. Microsoft Edge provides everything X\_ITE needs to give you the best performance.  
 <https://www.microsoft.com/windows/microsoft-edge>
 
