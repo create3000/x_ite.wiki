@@ -149,7 +149,7 @@ Additionally files can be compressed using GZip compression.
    </tbody>
 </table>
 
-For more information see [How to Configure Your Web Server](http://create3000.de/tutorials/how-to-configure-your-web-server/).
+For more information see [How to Configure Your Web Server](https://github.com/create3000/x_ite/wiki/How-To-Configure-Your-Web-Server).
 
 Fallback Content
 ----------------
