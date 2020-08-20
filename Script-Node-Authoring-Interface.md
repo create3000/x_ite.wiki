@@ -76,7 +76,7 @@ Numeric, boolean, and string literals are allowed. Numeric literals can be integ
 
 Here are some examples:
 
-```
+```js
 Script {
   inputOnly       SFBool  anInputField
   outputOnly      SFInt32 anOutputField
@@ -242,13 +242,13 @@ Supported Protocol in the Script Node's *url* Field
 
 The *url* field of the Script node may contain a URL that references ECMAScript code:
 
-```
+```js
 Script { url "http://foo.com/myScript.js" }
 ```
 
 The *ecmascript:* protocol allows the script to be placed inline as follows:
 
-```
+```js
 Script {
   url "ecmascript:
 
@@ -261,7 +261,7 @@ function foo () {
 
 The *url* field may contain multiple URL's and thus reference a remote file or in-line code:
 
-```
+```js
 Script {
   url [
     "http://foo.com/myScript.js",
@@ -292,7 +292,7 @@ Events sent to the Script node are passed to the corresponding ECMAScript functi
 For example, the following Script node has one inputOnly field whose name is  
 *start*:
 
-```
+```js
 Script {
   inputOnly SFBool start
   url "ecmascript:
@@ -358,7 +358,7 @@ Accessing InitializeOnly Fields and OutputOnly Fields of Other Nodes
 
 The script can access any inputOutput field, inputOnly fields or outputOnly fields of any node to which it has a pointer:
 
-```
+```js
 DEF SomeNode Transform { }
 
 Script {
