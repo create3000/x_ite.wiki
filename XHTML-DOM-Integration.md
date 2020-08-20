@@ -13,9 +13,9 @@ The complete documentation can be found at [https://github.com/andreasplesch/x\_
 Example
 =======
 
-<iframe allowfullscreen="allowfullscreen" class="iframe-class" frameborder="0" height="500" scrolling="yes" src="http://media.create3000.de/create3000/dom-integration/dom.integration.xhtml" width="100%"></iframe>
+[![XHTML DOM Example](https://create3000.github.io/media/x_ite/dom-integration/dom.integration.png)](https://create3000.github.io/media/x_ite/dom-integration/dom.integration.xhtml)
 
-[View scene in new window.](http://media.create3000.de/create3000/dom-integration/dom.integration.xhtml)
+[View scene in this window.](https://create3000.github.io/media/x_ite/dom-integration/dom.integration.xhtml)
 
 How use the Plug-In with X\_ITE
 ===============================
