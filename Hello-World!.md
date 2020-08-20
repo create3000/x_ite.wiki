@@ -42,7 +42,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 #X3D V3.3 utf8
 
 Transform {
@@ -80,7 +80,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```xml
+```js
 #X3D V3.3 utf8
 
 Transform {
@@ -111,7 +111,7 @@ url='"earth.png", "http://example.com/earth.png"'
 Classic Encoding
 ----------------
 
-```
+```js
 url [
   "earth.png",
   "http://example.com/earth.png"
@@ -164,7 +164,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 #X3D V3.3 utf8
 
 META "title" "about:hello_world"
