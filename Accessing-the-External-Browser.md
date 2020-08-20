@@ -186,7 +186,7 @@ A complete function reference for the X3DBrowser object and all other X3D JavaSc
 Example
 =======
 
-<iframe allowfullscreen="allowfullscreen" class="iframe-class" frameborder="0" height="500" scrolling="yes" src="http://media.create3000.de/create3000/external-browser/external-browser.html" width="100%"></iframe>
+![Adrenaline Molecule in 3D](https://create3000.github.io/media/x_ite/external-browser/external-browser.png)
 
 [View scene in this window.](https://create3000.github.io/media/x_ite/external-browser/external-browser.html)
 
@@ -290,4 +290,4 @@ The init function is called when the scene is loaded and installs a field callba
 
 X3D:
 
-The scene defines different named nodes with the »DEF« attribute, which can be accessed later. Download [adrenaline.x3d](http://media.create3000.de/create3000/external-browser/adrenaline.x3d).
+The scene defines different named nodes with the »DEF« attribute, which can be accessed later. Download [adrenaline.x3d](https://create3000.github.io/media/x_ite/external-browser/adrenaline.x3d).
