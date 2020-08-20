@@ -52,7 +52,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 #X3D V3.3 utf8
 
 # A sample file with a simple scene
@@ -94,7 +94,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 WorldInfo {
  title "Tutorial"
  info [
@@ -126,7 +126,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 Shape {
   appearance Appearance {
     material Material { }
@@ -171,7 +171,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 Transform {
   translation 1 1 1
   rotation 0 1 0 0.78
@@ -203,7 +203,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 Anchor {
   url "next-page.html"
   description "Look forward"
@@ -227,7 +227,7 @@ parameter='"target=_blank"'
 Classic Encoding
 ----------------
 
-```
+```js
 parameter [ "target=_blank" ]
 ```
 
@@ -247,7 +247,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 Background {
   skyColor [0.5 0.5 0.5]
 }
@@ -272,7 +272,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 DEF LookAtHouse Viewpoint {
   position 0 2 10
   orientation 0 1 0 3.14
@@ -294,7 +294,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 Anchor {
   url "#LookAtHouse"
 }
@@ -318,7 +318,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 NavigationInfo {
   headlight FALSE
 }
