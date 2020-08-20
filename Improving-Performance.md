@@ -52,7 +52,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```css
+```js
 DEF Tree1 Transform {
   children DEF Tree Inline {
     url "tree.x3d"
@@ -151,7 +151,7 @@ function set_whichChoice (value)
 Classic Encoding
 ----------------
 
-```css
+```js
 #X3D V3.3 utf8 Titania V4.3.0
 
 PROTO BooleanSwitch [
