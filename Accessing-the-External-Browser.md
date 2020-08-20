@@ -41,7 +41,7 @@ X3D (function ()
 
 If something went wrong, the error callback is called:
 
-```
+```html
 <script type="text/javascript">
 
 X3D (function ()
@@ -72,11 +72,11 @@ Functions
 
 ### X3D **noConflict** ()
 
-In X\_ITE's case, the <span class="lang:default decode:true crayon-inline ">X3D</span> function object is the main entry function. If you need to use another JavaScript library alongside X\_ITE, return control of the <span class="lang:default decode:true crayon-inline ">X3D</span> function object back to the other library with a call to <span class="lang:default decode:true crayon-inline">X3D .noConflict ()</span> . Old references of <span class="lang:default decode:true crayon-inline ">X3D</span> function object are saved during X\_ITE initialization; <span class="lang:default decode:true crayon-inline ">X3D .noConflict ()</span> simply restores them. The return value is the <span class="lang:default decode:true crayon-inline ">X3D</span> function object itself.
+In X\_ITE's case, the `X3D` function object is the main entry function. If you need to use another JavaScript library alongside X\_ITE, return control of the `X3D` function object back to the other library with a call to `X3D .noConflict ()`. Old references of `X3D` function object are saved during X\_ITE initialization; `X3D .noConflict ()` simply restores them. The return value is the `X3D` function object itself.
 
-If for some reason two versions of X\_ITE are loaded (which is not recommended), calling <span class="lang:default decode:true crayon-inline ">X3D .noConflict ()</span> from the second version will return the globally scoped <span class="lang:default decode:true crayon-inline ">X3D</span> object to those of the first version.
+If for some reason two versions of X\_ITE are loaded (which is not recommended), calling `X3D .noConflict ()` from the second version will return the globally scoped `X3D` object to those of the first version.
 
-```
+```html
 <script src="other_lib.js"></script>
 <script src="x_ite.js"></script>
 <script>
@@ -91,7 +91,7 @@ The following services can be used to establish a session and obtain the X3DBrow
 
 The *selector* argument must be a string containing a valid CSS selector expression to match elements against. If no selector was given, »X3DCanvas« is used as selector string. The return value is the appropriate X3DBrowser object.
 
-```
+```js
 // Obtain X3DBrowser object of X3DCanvas element with id »browser«.
 var Browser = X3D .getBrowser ("X3DCanvas#browser");
 ```
@@ -100,7 +100,7 @@ var Browser = X3D .getBrowser ("X3DCanvas#browser");
 
 Given a DOM element that represents a X3DCanvas element, the getBrowser function returns the appropriate X3DBrowser object.
 
-```
+```js
 // Query all X3DCanvas elements within the HTML page.
 var x3dcanvases = document .querySelectorAll ("X3DCanvas");
 
@@ -116,7 +116,7 @@ for (var i = 0; i < x3dcanvases .length; ++ i)
 
 Creates a new X3DCanvas DOM element, initializes it and returns it. Throws an exception if the browser object cannot be created.
 
-```
+```js
 function addBrowser (parent)
 {
    // Create a new X3DCanvas element.
@@ -137,7 +137,7 @@ The X3D object has several properties, you can use any of the properties below.
 
 The X3DConstants object defines values that can be useful for scripting.
 
-```
+```js
 function foo (node)
 {
   // Get node type array.
@@ -169,7 +169,7 @@ function foo (node)
 
 All X3DFields (SFColor, ..., MFBool, MFColor, and so on). The fields can be created using the object as construtor. **Note:** Scalar objects like SFBool, SFDouble, SFFloat, SFInt32, SFString, and SFTime have no constructor, just use the built-in JavaScript types Boolean, Number, and String.
 
-```
+```js
 // Create a new translation vector and
 // determine the length of this vector.
 
@@ -194,7 +194,7 @@ Adding HTML controls to your scene is no rocket science. We have added some HTML
 
 JavaScript:
 
-```
+```js
 <script type="text/javascript">
 function init ()
 {
@@ -268,7 +268,7 @@ function spin ()
 
 HTML:
 
-```
+```html
 <X3DCanvas src="external-browser.x3d" onload="init ()"/>
 <div class="buttons">
   <button id="center" class="button" onclick="center ()">Center</button>
