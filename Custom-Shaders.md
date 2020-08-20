@@ -20,7 +20,7 @@ WebGL uses the GLSL language to write shaders that can be run across all browser
 X3D
 ---
 
-```
+```js
 #X3D V3.3 utf8
 
 DEF Timer TimeSensor {
@@ -1116,7 +1116,7 @@ Logarithmic Depth Buffer
 
 I assume pretty much every 3D programmer runs into Z-buffer issues sooner or later. Especially when doing planetary rendering; the distant stuff can be a thousand kilometers away but you still would like to see fine details right in front of the camera. First enable the logarithmic depth buffer:
 
-```
+```js
 Script {
   url "ecmascript:
 
