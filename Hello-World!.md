@@ -14,9 +14,11 @@ In this tutorial, you will learn how to create a simple hello world scene with X
 Example
 -------
 
-\[X3DCanvas class="example" src="http://media.create3000.de/tutorials/hello-world/hello-world.x3d" splashScreen="false" notifications="false" timings="false" contextMenu="false"\]![hello-world ](../../../uploads/2017/08/hello-world.png "[Tags]")\[/X3DCanvas\]
+[![Hello World Image](https://create3000.github.io/media/tutorials/hello-world/hello-world.png)](https://create3000.github.io/media/tutorials/hello-world/example.html)
 
-[Download ZIP Archive](http://media.create3000.de/tutorials/hello-world.zip)
+[View scene in this window.](https://create3000.github.io/media/tutorials/hello-world/example.html)
+
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/hello-world/hello-world.zip)
 
 As first a very easy example, we will create a sphere with a texture and a text below the sphere. Let's start with the sphere:
 
@@ -93,7 +95,7 @@ Transform {
 }
 ```
 
-![hello-world](../../../uploads/2017/08/hello-world-sphere.png)  
+![Hello World in the Outliner](https://create3000.github.io/media/tutorials/hello-world/hello-world-outliner.png)
 
 Outline Editor view
 
@@ -208,4 +210,4 @@ We position the text below the sphere by a translation of about 1 Meter along th
 Hello World in Titania
 ======================
 
-[![hello-world ](../../../uploads/2017/08/hello-world-titania.png)](http://create3000.de/wp-content/uploads/2017/08/hello-world-titania.png)
+![Hello World in Titania](https://create3000.github.io/media/tutorials/hello-world/hello-world-titania.png)
