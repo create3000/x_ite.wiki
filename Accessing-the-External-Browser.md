@@ -16,14 +16,14 @@ X3D (callback[, errorCallback]);
 
 The callback function is called when the browser is available. The callback function takes no arguments. The error callback is called if an error occurred, it has one argument *error.*
 
-```
+```js
 function callback ()
 function errorCallback (error)
 ```
 
 The external browser can be accessed by calling the **X3D.getBrowser(*selector*)** function, *selector* can be any CSS selector:
 
-```
+```html
 <script type="text/javascript">
 
 X3D (function ()
