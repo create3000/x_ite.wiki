@@ -181,7 +181,7 @@ var
 Function Reference
 ==================
 
-A complete function reference for the X3DBrowser object and all other X3D JavaScript objects can be found [here](http://create3000.de/titania/tutorials/ecmascript-object-and-function-definitions/).
+A complete function reference for the X3DBrowser object and all other X3D JavaScript objects can be found [here](https://github.com/create3000/x_ite/wiki/ECMAScript-Object-and-Function-Definitions).
 
 Example
 =======
