@@ -35,7 +35,7 @@ GitCDN serves raw files directly from GitHub with proper Content-Type headers an
 
 **Snipped:**
 
-```
+```html
 <link rel="stylesheet" type="text/css" href="https://create3000.github.io/code/x_ite/4.6.10/dist/x_ite.css"/>
 <script type="text/javascript" src="https://create3000.github.io/code/x_ite/4.6.10/dist/x_ite.min.js"></script>
 ```
@@ -44,7 +44,7 @@ GitCDN serves raw files directly from GitHub with proper Content-Type headers an
 
 If you are a developer and you always wanna be up to date:
 
-```
+```html
 <link rel="stylesheet" type="text/css" href="https://create3000.github.io/code/x_ite/latest/dist/x_ite.css"/>
 <script type="text/javascript" src="https://create3000.github.io/code/x_ite/latest/dist/x_ite.min.js"></script>
 ```
@@ -56,7 +56,7 @@ Open Source CDN, free, fast, and reliable.
 
 **Snipped:**
 
-```
+```html
 <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/create3000/x_ite@latest/dist/x_ite.css"/>
 <script type="text/javascript" src="https://cdn.jsdelivr.net/gh/create3000/x_ite@latest/dist/x_ite.min.js"></script>
 ```
@@ -83,7 +83,7 @@ To display your X3D scene in a HTML5 page first save your scene as X3D XML Encod
 
 The HTML5 page is quite easy to create, the HTML5 code below shows you the minimum requirements. The path to the X3D scene is specified in the src attribute of the &lt;X3DCanvas&gt; tag.
 
-```
+```html
 <html>
   <head>
     <meta charset="utf-8"/>
@@ -160,14 +160,14 @@ Providing fallback content is very straightforward: just insert the alternate co
 
 For example, we could provide a text description of the X3D element or provide a static image of the dynamically rendered content. This can look something like this:
 
-```
+```html
 <X3DCanvas src="world.x3d">
   <p>Current stock price: $3.15 +0.15</p>
 </X3DCanvas>
 
 ```
 
-```
+```html
 <X3DCanvas src="world.x3dv">
   <img src="images/clock.png"/>
 </X3DCanvas></span>
@@ -225,7 +225,7 @@ A MFString value with urls that should be loaded on page load. If no url attribu
 Example
 -------
 
-```
+```html
 <X3DCanvas cache="true" src="path/to/your/X3D/world.x3d"></X3DCanvas>
 ```
 
