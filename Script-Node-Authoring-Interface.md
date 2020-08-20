@@ -121,7 +121,7 @@ OutputOnly fields are very similar to field variables in that their values persi
 
 Every object has a set of *properties* and *methods*. Properties are names on the object that can be selected (using the '.' operator) then used in an expression or as the target of an expression. Methods are names on the object that can be called (using the function call operator) to perform some operation on the object. For example:
 
-```
+```js
 function someFunction ()
 {
   a = new SFColor (0.5, 0.5, 0.5);
@@ -137,7 +137,7 @@ Object Construction
 
 For each object type there is a corresponding constructor. Constructors typically take a flexible set of parameters to allow construction of objects with any initial value. MF objects are essentially arrays so they always take 0 or more parameters of the corresponding SF object type. A value of a given data type is created using the *new* keyword with the data type name. For instance:
 
-```
+```js
 a = new SFVec3f (0, 1, 0);   // 'a' has a SFVec3f containing 0, 1, 0
 b = new MFFloat (1, 2, 3, 4) // 'b' has a MFFloat containing 4 floats
 ```
