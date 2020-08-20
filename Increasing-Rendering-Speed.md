@@ -84,7 +84,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```js
 DEF House Group {
   children [
     DEF InsideHouse Transform {
