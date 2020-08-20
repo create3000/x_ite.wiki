@@ -26,3 +26,4 @@
 
 * [Tutorials Overview](https://github.com/create3000/x_ite/wiki/Tutorials)
   * [Hello World!](https://github.com/create3000/x_ite/wiki/Hello-World!)
+  * [Basic Nodes](https://github.com/create3000/x_ite/wiki/Basic-Nodes)
