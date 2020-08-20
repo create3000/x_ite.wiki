@@ -52,7 +52,7 @@ XML Encoding
 Classic Encoding
 ----------------
 
-```
+```css
 DEF Tree1 Transform {
   children DEF Tree Inline {
     url "tree.x3d"
