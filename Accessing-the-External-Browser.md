@@ -188,7 +188,7 @@ Example
 
 <iframe allowfullscreen="allowfullscreen" class="iframe-class" frameborder="0" height="500" scrolling="yes" src="http://media.create3000.de/create3000/external-browser/external-browser.html" width="100%"></iframe>
 
-[View scene in new window.](http://media.create3000.de/create3000/external-browser/external-browser.html)
+[View scene in this window.](https://create3000.github.io/media/x_ite/external-browser/external-browser.html)
 
 Adding HTML controls to your scene is no rocket science. We have added some HTML buttons below the X3DCanvas, which on click call a callback function.
 
