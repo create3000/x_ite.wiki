@@ -10,7 +10,7 @@ Example
 
 ![Shader Example](https://create3000.github.io/x_ite-docs/images/water-quality.png)
 
-[Show example in new window.](https://create3000.github.io/x_ite-docs/examples/X3D/WaterQuality/example.html)
+[View scene in this window.](https://create3000.github.io/x_ite-docs/examples/X3D/WaterQuality/example.html)
 
 Shaders and Shader Definition
 =============================
