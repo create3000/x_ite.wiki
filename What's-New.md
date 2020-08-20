@@ -627,7 +627,9 @@ DirectionalLight, SpotLight, and PointLight are now able to cast shadows. Let’
 
 You can tune the *shadowIntensity*. It is the intensity of the shadow. 0 means no shadow, 1 means pure black shadow.
 
-![x_ite-dymamic-shadows   ](http://create3000.de/wp-content/uploads/2017/08/x_ite-dymamic-shadows.png)<small class="small">Dynamic shadows in X\_ITE</small>
+![Dynamic Shadows](https://create3000.github.io/x_ite-docs/images/dynamic-shadows.png)
+
+<small class="small">Dynamic shadows in X\_ITE</small>
 
 X\_ITE v4.1.7 released
 ======================
@@ -814,7 +816,8 @@ Cobweb 3.0 Released
 
 *Leipzig, 12th April 2017:* We finally released version 3.0 now. All fields derived from X3DArrayField have now two new functions *»push«* and *»unshift«* which operate like the corresponding JavaScript Array functions. All fields derived from X3DField have now a new function *»equals«* which makes it easy to compare two field values. The XMLParser was reworked and is now more secure and several issues are fixed. And last but not least we are proud to announce that prototypes do completely work now with XMTML DOM Integration.
 
-![x_ite-dymamic-shadows ](http://www.create3000.de/wp-content/uploads/2017/08/mountains.jpg)  
+![Mountains Shader Example](https://create3000.github.io/x_ite-docs/images/mountains.jpg)
+  
 <small>New Shader Example »Mountains«</small>
 
 New Features and Bug Fixes
