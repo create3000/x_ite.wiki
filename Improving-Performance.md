@@ -151,7 +151,7 @@ function set_whichChoice (value)
 Classic Encoding
 ----------------
 
-```
+```css
 #X3D V3.3 utf8 Titania V4.3.0
 
 PROTO BooleanSwitch [
