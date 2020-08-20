@@ -10,7 +10,7 @@ Introduction
 
 There is the X3D object which is always available, it expects at least one function handler that is called when the browsers (&lt;X3DCanvas&gt; elements) are ready, or the second function handler is called if an error occurred.
 
-```
+```js
 X3D (callback[, errorCallback]);
 ```
 
