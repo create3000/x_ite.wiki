@@ -8,7 +8,7 @@ However, you will often want to perform special effects or special cases for you
 Example
 =======
 
-![Shader Example](https://create3000.github.io/x_ite-docs/images/water-quality.png)
+![Shader Example](https://create3000.github.io/media/images/water-quality.png)
 
 [View scene in this window.](https://create3000.github.io/x_ite-docs/examples/X3D/WaterQuality/example.html)
 
