@@ -15,7 +15,7 @@ Simple, fast and efficient, our X3D tutorials give you all the tips and tricks t
 - [A quick overview: basic nodes](http://create3000.de/titania/tutorials/basic-nodes/)
   - Here are the basic nodes described, which are often used in an X3D world.
 
-Shapes, geometry, and appearance
+Shapes, geometry, and appearance:
 
 - [Introducing X3D ](http://create3000.de/users-guide/tutorials/shapes-geometry-and-appearance-2/shapes-geometry-and-appearance/)
 - [Building a X3D world](http://create3000.de/users-guide/tutorials/shapes-geometry-and-appearance-2/building-a-x3d-world/)
@@ -25,7 +25,7 @@ Shapes, geometry, and appearance
 - [Grouping nodes ](http://create3000.de/users-guide/tutorials/shapes-geometry-and-appearance-2/grouping-nodes/)
 - [Naming nodes](http://create3000.de/users-guide/tutorials/shapes-geometry-and-appearance-2/naming-nodes/)
 
-Animation, sensors, and geometry
+Animation, sensors, and geometry:
 
 - [Introducing animation](http://create3000.de/users-guide/tutorials/introducing-animation/)
 - [Animating transforms](http://create3000.de/users-guide/tutorials/animating-transforms/)
@@ -36,7 +36,7 @@ Animation, sensors, and geometry
 - [Controlling color on coordinate-based geometry](http://create3000.de/users-guide/tutorials/controlling-color-on-coordinate-based-geometry/)
 - [Controlling shading on coordinate-based geometry](http://create3000.de/users-guide/tutorials/controlling-shading-on-coordinate-based-geometry/)
 
-Textures, lights, and environment
+Textures, lights, and environment:
 
 - [Mapping textures](http://create3000.de/users-guide/tutorials/mapping-textures/)
 - [Controlling how textures are mapped](http://create3000.de/users-guide/tutorials/controlling-how-textures-are-mapped/)
@@ -48,7 +48,7 @@ Textures, lights, and environment
 - [Controlling navigation](http://create3000.de/users-guide/tutorials/controlling-navigation/)
 - [Sensing the viewer](http://create3000.de/users-guide/tutorials/sensing-the-viewer/)
 
-Scripts and prototypes
+Scripts and prototypes:
 
 - [Controlling detail](http://create3000.de/users-guide/tutorials/controlling-detail/)
 - [Introducing script use](http://create3000.de/users-guide/tutorials/introducing-script-use/)
