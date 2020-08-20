@@ -25,7 +25,7 @@ Create an HTML or XHTML page and save it, additionally the »x\_ite\_dom.js« sc
 Example
 -------
 
-```
+```html
 <html xmlns="http://www.w3.org/1999/xhtml">
   <head>
     <title>XHTML DOM access for X_ITE</title>
