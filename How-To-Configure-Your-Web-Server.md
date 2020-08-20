@@ -50,7 +50,7 @@ If the file is gzipped, then the content-encoding value is »gzip« with the app
 
 The simplest way to set your server to correctly display X3D files is to add the following to your document root's .htaccess file:
 
-```
+```xml
 <IfModule mod_mime.c>
   # Add X3D mime types.
   AddType model/x3d+xml .x3d
@@ -71,7 +71,7 @@ The simplest way to set your server to correctly display X3D files is to add the
 
 Because X3D files are pure text you can compress them on the fly. This can reduce the file size up to a factor of ten:
 
-```
+```xml
 <IfModule mod_deflate.c>
   # Compress X3D on the fly.
   AddOutputFilterByType DEFLATE model/x3d+xml
