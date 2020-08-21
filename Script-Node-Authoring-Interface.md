@@ -31,48 +31,16 @@ Variable names must start with the a lowercase character ('a' through 'z'), an u
 
 Numeric, boolean, and string literals are allowed. Numeric literals can be integers in decimal (417), hex (0x5C), or octal (0177) notation. They can also be floating point numbers in fixed (1.76) or exponential (2.7e-12) notation. All numeric literals are of the number type. Boolean literals can be 'true' or 'false' and have the boolean type. String literals can be any sequence of UTF8 characters enclosed in single quotes ('), and have the type String. Special (non-printable) characters can be included in a string using the following escape sequences:
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Sequence</th>
-         <th>Meaning</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>\b</td>
-         <td>backspace</td>
-      </tr>
-      <tr>
-         <td>\f</td>
-         <td>form feed</td>
-      </tr>
-      <tr>
-         <td>\n</td>
-         <td>new line</td>
-      </tr>
-      <tr>
-         <td>\r</td>
-         <td>carriage return</td>
-      </tr>
-      <tr>
-         <td>\t</td>
-         <td>tab</td>
-      </tr>
-      <tr>
-         <td>\'</td>
-         <td>single quote (apostrophe)</td>
-      </tr>
-      <tr>
-         <td>\"</td>
-         <td>double quote</td>
-      </tr>
-      <tr>
-         <td>\\</td>
-         <td>backslash</td>
-      </tr>
-   </tbody>
-</table>
+| Sequence | Meaning                   |
+|----------|---------------------------|
+| \\b      | backspace                 |
+| \\f      | form feed                 |
+| \\n      | new line                  |
+| \\r      | carriage return           |
+| \\t      | tab                       |
+| \\'      | single quote (apostrophe) |
+| \\"      | double quote              |
+| \\\\     | backslash                 |
 
 Here are some examples:
 
