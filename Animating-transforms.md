@@ -195,24 +195,24 @@ Interpolation fills in values between your key values:
          <td>0.0 0.0 0.0</td>
       </tr>
       <tr>
-         <td style="text-align: right;">*0.1*</td>
-         <td>*0.4 0.1 0.0*</td>
+         <td style="text-align: right;"></I>0.1<I></td>
+         <td><I>0.4 0.1 0.0</I></td>
       </tr>
       <tr>
-         <td style="text-align: right;">*0.2*</td>
-         <td>*0.8 0.2 0.0*</td>
+         <td style="text-align: right;"><I>0.2</I></td>
+         <td><I>0.8 0.2 0.0</I></td>
       </tr>
       <tr>
-         <td style="text-align: right;">*...*</td>
-         <td>*...*</td>
+         <td style="text-align: right;"><I>...</I></td>
+         <td><I>...</I></td>
       </tr>
       <tr>
          <td>0.5</td>
          <td>4.0 1.0 0.0</td>
       </tr>
       <tr>
-         <td style="text-align: right;">*...*</td>
-         <td>*...*</td>
+         <td style="text-align: right;"><I>...</I></td>
+         <td><I>...</I></td>
       </tr>
    </tbody>
 </table>
