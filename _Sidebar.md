@@ -42,6 +42,7 @@
   * [Sensing viewer actions](https://github.com/create3000/x_ite/wiki/Sensing-viewer-actions)
   * [Building shapes out of points, lines, and faces](https://github.com/create3000/x_ite/wiki/Building-shapes-out-of-points,-lines,-and-faces)
   * [Building elevation grids](https://github.com/create3000/x_ite/wiki/Building-elevation-grids)
+  * [Building extruded shapes](https://github.com/create3000/x_ite/wiki/Building-extruded-shapes)
 * Textures, lights, and environment
 * Scripts and prototypes
 * Optimize your scene
