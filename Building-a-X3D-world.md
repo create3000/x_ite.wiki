@@ -8,6 +8,7 @@ X3D files contain:
 - Nodes - nuggets of scene information
 - Fields - node attributes you can change
 - Values - attribute values
+- Routes - connections between fields
 - more ...
 
 A sample X3D file
