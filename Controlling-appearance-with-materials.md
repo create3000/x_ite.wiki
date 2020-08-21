@@ -134,35 +134,35 @@ Colors specify:
          <td>1.0</td>
          <td>1.0</td>
          <td>1.0</td>
-         <td style="background-color: #ffffff;"></td>
+         <td style="background-color: #ffffff;"><img src="https://via.placeholder.com/15/ffffff/000000?text=+" alt="white"/></td>
       </tr>
       <tr>
          <td>Red</td>
          <td>1.0</td>
          <td>0.0</td>
          <td>0.0</td>
-         <td style="background-color: #ff0000;"></td>
+         <td style="background-color: #ff0000;"><img src="https://via.placeholder.com/15/ff0000/000000?text=+" alt="red"/></td>
       </tr>
       <tr>
          <td>Yellow</td>
          <td>1.0</td>
          <td>1.0</td>
          <td>0.0</td>
-         <td style="background-color: #fff000;"></td>
+         <td style="background-color: #fff000;"><img src="https://via.placeholder.com/15/fff000/000000?text=+" alt="yellow"/></td>
       </tr>
       <tr>
          <td>Cyan</td>
          <td>0.0</td>
          <td>1.0</td>
          <td>1.0</td>
-         <td style="background-color: #00ffff;"></td>
+         <td style="background-color: #00ffff;"><img src="https://via.placeholder.com/15/00ffff/000000?text=+" alt="cyan"/></td>
       </tr>
       <tr>
          <td>Brown</td>
          <td>0.5</td>
          <td>0.2</td>
          <td>0</td>
-         <td style="background-color: #692929;"></td>
+         <td style="background-color: #692929;"><img src="https://via.placeholder.com/15/692929/000000?text=+" alt="brown"/></td>
       </tr>
    </tbody>
 </table>
