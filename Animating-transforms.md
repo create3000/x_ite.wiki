@@ -182,40 +182,14 @@ Each key position along a path has:
 
 Interpolation fills in values between your key values:
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Fractional Time</th>
-         <th>Position</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>0.0</td>
-         <td>0.0 0.0 0.0</td>
-      </tr>
-      <tr>
-         <td style="text-align: right;"><I>0.1</I></td>
-         <td><I>0.4 0.1 0.0</I></td>
-      </tr>
-      <tr>
-         <td style="text-align: right;"><I>0.2</I></td>
-         <td><I>0.8 0.2 0.0</I></td>
-      </tr>
-      <tr>
-         <td style="text-align: right;"><I>...</I></td>
-         <td><I>...</I></td>
-      </tr>
-      <tr>
-         <td>0.5</td>
-         <td>4.0 1.0 0.0</td>
-      </tr>
-      <tr>
-         <td style="text-align: right;"><I>...</I></td>
-         <td><I>...</I></td>
-      </tr>
-   </tbody>
-</table>
+| Fractional Time | Position      |
+|-----------------|---------------|
+| 0.0             | 0.0 0.0 0.0   |
+| *0.1*           | *0.4 0.1 0.0* |
+| *0.2*           | *0.8 0.2 0.0* |
+| *...*           | *...*         |
+| 0.5             | 4.0 1.0 0.0   |
+| *...*           | *...*         |
 
 Syntax: PositionInterpolator
 ============================
@@ -311,30 +285,18 @@ ROUTE Position1.value_changed TO Particle1.set_translation
 Using other types of interpolators
 ==================================
 
-<table class=" table">
-   <tbody>
-      <tr>
-         <td>Animate position</td>
-         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#PositionInterpolator">PositionInterpolator</a></td>
-      </tr>
-      <tr>
-         <td>Animate rotation</td>
-         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#OrientationInterpolator">OrientationInterpolator</a></td>
-      </tr>
-      <tr>
-         <td>Animate scale</td>
-         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#PositionInterpolator">PositionInterpolator</a></td>
-      </tr>
-      <tr>
-         <td>Animate color</td>
-         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#ColorInterpolator">ColorInterpolator</a></td>
-      </tr>
-      <tr>
-         <td>Animate transparency</td>
-         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#ScalarInterpolator">ScalarInterpolator</a></td>
-      </tr>
-   </tbody>
-</table>
+|                      |                             |
+|----------------------|-----------------------------|
+| Animate position     | [PositionInterpolator][]    |
+| Animate rotation     | [OrientationInterpolator][] |
+| Animate scale        | [PositionInterpolator][]    |
+| Animate color        | [ColorInterpolator][]       |
+| Animate transparency | [ScalarInterpolator][]      |
+
+  [PositionInterpolator]: https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#PositionInterpolator
+  [OrientationInterpolator]: https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#OrientationInterpolator
+  [ColorInterpolator]: https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#ColorInterpolator
+  [ScalarInterpolator]: https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#ScalarInterpolator
 
 Syntax: OrientationInterpolator
 ===============================
