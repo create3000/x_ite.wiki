@@ -26,10 +26,12 @@
 
 * [Overview](https://github.com/create3000/x_ite/wiki/Tutorials)
 
-* Basic Tutorials
-  * [Hello World!](https://github.com/create3000/x_ite/wiki/Hello-World!)
-  * [Basic Nodes](https://github.com/create3000/x_ite/wiki/Basic-Nodes)
+Basic Tutorials
 
-* Optimize Your Scene
-  * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
-  * [Increasing Rendering Speed](https://github.com/create3000/x_ite/wiki/Increasing-Rendering-Speed)
+* [Hello World!](https://github.com/create3000/x_ite/wiki/Hello-World!)
+* [Basic Nodes](https://github.com/create3000/x_ite/wiki/Basic-Nodes)
+
+Optimize Your Scene
+
+* [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
+* [Increasing Rendering Speed](https://github.com/create3000/x_ite/wiki/Increasing-Rendering-Speed)
