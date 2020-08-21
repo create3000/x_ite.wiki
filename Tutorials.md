@@ -30,7 +30,7 @@ Animation, sensors, and geometry
 - [Introducing animation](https://github.com/create3000/x_ite/wiki/Introducing-animation)
 - [Animating transforms](https://github.com/create3000/x_ite/wiki/Animating-transforms)
 - [Sensing viewer actions](https://github.com/create3000/x_ite/wiki/Sensing-viewer-actions)
-- [Building shapes out of points, lines, and faces](http://create3000.de/users-guide/tutorials/building-shapes-out-of-points-lines-and-faces/)
+- [Building shapes out of points, lines, and faces](https://github.com/create3000/x_ite/wiki/Building-shapes-out-of-points,-lines,-and-faces)
 - [Building elevation grids](http://create3000.de/building-elevation-grids/)
 - [Building extruded shapes](http://create3000.de/users-guide/tutorials/building-extruded-shapes/)
 - [Controlling color on coordinate-based geometry](http://create3000.de/users-guide/tutorials/controlling-color-on-coordinate-based-geometry/)
