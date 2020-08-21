@@ -31,6 +31,14 @@ Basic Tutorials
 * [Hello World!](https://github.com/create3000/x_ite/wiki/Hello-World!)
 * [Basic Nodes](https://github.com/create3000/x_ite/wiki/Basic-Nodes)
 
+Shapes, geometry, and appearance
+
+Animation, sensors, and geometry
+
+Textures, lights, and environment
+
+Scripts and prototypes
+
 Optimize Your Scene
 
 * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
