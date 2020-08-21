@@ -44,6 +44,7 @@
   * [Building elevation grids](https://github.com/create3000/x_ite/wiki/Building-elevation-grids)
   * [Building extruded shapes](https://github.com/create3000/x_ite/wiki/Building-extruded-shapes)
   * [Controlling color on coordinate-based geometry](https://github.com/create3000/x_ite/wiki/Controlling-color-on-coordinate-based-geometry)
+  * [Controlling shading on coordinate-based geometry](https://github.com/create3000/x_ite/wiki/Controlling-shading-on-coordinate-based-geometry)
 * Textures, lights, and environment
 * Scripts and prototypes
 * Optimize your scene
