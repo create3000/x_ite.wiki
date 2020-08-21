@@ -27,7 +27,7 @@ Shapes, geometry, and appearance
 
 Animation, sensors, and geometry
 
-- [Introducing animation](http://create3000.de/users-guide/tutorials/introducing-animation/)
+- [Introducing animation](https://github.com/create3000/x_ite/wiki/Introducing-animation)
 - [Animating transforms](http://create3000.de/users-guide/tutorials/animating-transforms/)
 - [Sensing viewer actions](http://create3000.de/users-guide/tutorials/sensing-viewer-actions/)
 - [Building shapes out of points, lines, and faces](http://create3000.de/users-guide/tutorials/building-shapes-out-of-points-lines-and-faces/)
