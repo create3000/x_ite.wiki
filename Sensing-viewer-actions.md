@@ -22,7 +22,7 @@ There are four main action sensor types:
 - [CylinderSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingsensor.html#CylinderSensor) senses drags
 - [PlaneSensor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/pointingsensor.html#PlaneSensor) senses drags
 
-The [Anchor](http://create3000.de/users-guide/components/networking/anchor/) node is a special-purpose action sensor with a built-in response.
+The [Anchor](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking.html#Anchor) node is a special-purpose action sensor with a built-in response.
 
 Sensing shapes
 ==============
