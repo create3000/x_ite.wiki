@@ -117,37 +117,12 @@ As of version 1.19, X\_ITE can now parse either X3D XML Encoding or X3D Classic 
 
 Additionally files can be compressed using GZip compression.
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>X3D Encoding</th>
-         <th>File Extension</th>
-         <th>MIME Type</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td rowspan="1">XML</td>
-         <td rowspan="1">.x3d, .x3dz</td>
-         <td rowspan="1">model/x3d+xml</td>
-      </tr>
-      <tr>
-         <td>JSON</td>
-         <td>.x3dj</td>
-         <td>model/x3d+json</td>
-      </tr>
-      <tr>
-         <td>Classic VRML</td>
-         <td>.x3dv, .x3dvz</td>
-         <td>model/x3d+vrml</td>
-      </tr>
-      <tr>
-         <td>VRML</td>
-         <td>.wrl, .wrz</td>
-         <td>model/vrml</td>
-      </tr>
-   </tbody>
-</table>
+| X3D Encoding | File Extension | MIME Type      |
+|--------------|----------------|----------------|
+| XML          | .x3d, .x3dz    | model/x3d+xml  |
+| JSON         | .x3dj          | model/x3d+json |
+| Classic VRML | .x3dv, .x3dvz  | model/x3d+vrml |
+| VRML         | .wrl, .wrz     | model/vrml     |
 
 For more information see [How to Configure Your Web Server](https://github.com/create3000/x_ite/wiki/How-To-Configure-Your-Web-Server).
 
@@ -202,7 +177,7 @@ Type: script code. This event handler will be called on the X3DCanvas element wh
 
 Type: script code. This event handler will be called on the X3DCanvas element when a scene is unloaded or replaced by another world.
 
- **preserveDrawingBuffer**
+**preserveDrawingBuffer**
 
 A Boolean value (true or false). If the value is true the drawing buffers will not be cleared and will preserve their values. The default value for preserveDrawingBuffer is false. Set preserveDrawingBuffer to true if you want to save the image from the canvas. Keep in mind setting preserveDrawingBuffer to true can have performance implications.
 
