@@ -39,6 +39,7 @@
 * Animation, sensors, and geometry
   * [Introducing animation](https://github.com/create3000/x_ite/wiki/Introducing-animation)
   * [Animating transforms](https://github.com/create3000/x_ite/wiki/Animating-transforms)
+  * [Sensing viewer actions](https://github.com/create3000/x_ite/wiki/Sensing-viewer-actions)
 * Textures, lights, and environment
 * Scripts and prototypes
 * Optimize your scene
