@@ -30,7 +30,7 @@ Supported Statements
 Supported Profiles
 ==================
 
-X\_ITE has achieved the [X3D Immersive Profile](http://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/immersive.html) support (which matches the VRML97 palette) verified by the X3D consortium at [web3d.org](http:/.html).
+X\_ITE has achieved the [X3D Immersive Profile](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/immersive.html) support (which matches the VRML97 palette) verified by the X3D consortium at [web3d.org](https://www.web3d.org).
 
 Supported Components
 ====================
