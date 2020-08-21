@@ -34,6 +34,7 @@
   * [Building primitive shapes](https://github.com/create3000/x_ite/wiki/Building-primitive-shapes)
   * [Transforming Shapes](https://github.com/create3000/x_ite/wiki/Transforming-Shapes)
   * [Controlling appearance with materials](https://github.com/create3000/x_ite/wiki/Controlling-appearance-with-materials)
+  * [Grouping nodes](https://github.com/create3000/x_ite/wiki/Grouping-nodes)
 * Animation, sensors, and geometry
 * Textures, lights, and environment
 * Scripts and prototypes
