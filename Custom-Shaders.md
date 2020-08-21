@@ -124,24 +124,10 @@ A ComposedShader node provides the capability to define custom fields like the S
 Node fields
 -----------
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th scope="col">X3D texture type</th>
-         <th scope="col">GLSL variable type</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>X3DTexture2DNode</td>
-         <td>sampler2D</td>
-      </tr>
-      <tr>
-         <td>X3DEnvironmentTextureNode</td>
-         <td>samplerCube</td>
-      </tr>
-   </tbody>
-</table>
+| X3D texture type          | GLSL variable type |
+|---------------------------|--------------------|
+| X3DTexture2DNode          | sampler2D          |
+| X3DEnvironmentTextureNode | samplerCube        |
 
 X3D field types to GLSL data types
 ----------------------------------
@@ -577,345 +563,106 @@ A ComposedShader defines a number of special variables for the various shader st
 Uniform Struct x3d\_FogParameters
 ---------------------------------
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Type</th>
-         <th>Name</th>
-         <th>Comment</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>int</td>
-         <td>type</td>
-         <td>x3d_LinearFog, x3d_ExponentialFog</td>
-      </tr>
-      <tr>
-         <td>vec3</td>
-         <td>color</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>visibilityRange</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>mat3</td>
-         <td>matrix</td>
-         <td>inverse fog space matrix, rotation and scale components</td>
-      </tr>
-      <tr>
-         <td>bool</td>
-         <td>fogCoord</td>
-         <td>true if FogCoordinate is attached, otherwise false</td>
-      </tr>
-   </tbody>
-</table>
+| Type  | Name            | Comment                                                 |
+|-------|-----------------|---------------------------------------------------------|
+| int   | type            | x3d\_LinearFog, x3d\_ExponentialFog                     |
+| vec3  | color           |                                                         |
+| float | visibilityRange |                                                         |
+| mat3  | matrix          | inverse fog space matrix, rotation and scale components |
+| bool  | fogCoord        | true if FogCoordinate is attached, otherwise false      |
 
 Uniform Struct x3d\_LightSourceParameters
 -----------------------------------------
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Type</th>
-         <th>Name</th>
-         <th>Comment</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>int</td>
-         <td>type</td>
-         <td>x3d_DirectionalLight, x3d_PointLight, x3d_SpotLight</td>
-      </tr>
-      <tr>
-         <td>vec3</td>
-         <td>color</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>ambientIntensity</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>intensity</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>vec3</td>
-         <td>attenuation</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>vec3</td>
-         <td>location</td>
-         <td>location of light in view space coordinates</td>
-      </tr>
-      <tr>
-         <td>vec3</td>
-         <td>direction</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>beamWidth</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>cutOffAngle</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>radius</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>mat3</td>
-         <td>matrix</td>
-         <td>inverse light space matrix, rotation and scale components</td>
-      </tr>
-   </tbody>
-</table>
+| Type  | Name             | Comment                                                   |
+|-------|------------------|-----------------------------------------------------------|
+| int   | type             | x3d\_DirectionalLight, x3d\_PointLight, x3d\_SpotLight    |
+| vec3  | color            |                                                           |
+| float | ambientIntensity |                                                           |
+| float | intensity        |                                                           |
+| vec3  | attenuation      |                                                           |
+| vec3  | location         | location of light in view space coordinates               |
+| vec3  | direction        |                                                           |
+| float | beamWidth        |                                                           |
+| float | cutOffAngle      |                                                           |
+| float | radius           |                                                           |
+| mat3  | matrix           | inverse light space matrix, rotation and scale components |
 
 Uniform Struct x3d\_MaterialParameters
 --------------------------------------
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Type</th>
-         <th>Name</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>float</td>
-         <td>ambientIntensity</td>
-      </tr>
-      <tr>
-         <td>vec3</td>
-         <td>diffuseColor</td>
-      </tr>
-      <tr>
-         <td>vec3</td>
-         <td>specularColor</td>
-      </tr>
-      <tr>
-         <td>vec3</td>
-         <td>emissiveColor</td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>shininess</td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>transparency</td>
-      </tr>
-   </tbody>
-</table>
+| Type  | Name             |
+|-------|------------------|
+| float | ambientIntensity |
+| vec3  | diffuseColor     |
+| vec3  | specularColor    |
+| vec3  | emissiveColor    |
+| float | shininess        |
+| float | transparency     |
 
 Uniform Struct x3d\_PointPropertiesParameters
 ---------------------------------------------
 
-<table class=" table">
-   <tbody>
-      <tr>
-         <th style="width: 40px;">Type</th>
-         <th style="width: 153px;">Name</th>
-         <th style="width: 0px;">Comment</th>
-      </tr>
-      <tr>
-         <td style="width: 40px;">float</td>
-         <td style="width: 153px;">pointSizeScaleFactor</td>
-         <td style="width: 0px;"></td>
-      </tr>
-      <tr>
-         <td style="width: 40px;">float</td>
-         <td style="width: 153px;">pointSizeMinValue</td>
-         <td style="width: 0px;"></td>
-      </tr>
-      <tr>
-         <td style="width: 40px;">float</td>
-         <td style="width: 153px;">pointSizeMaxValue</td>
-         <td style="width: 0px;"></td>
-      </tr>
-      <tr>
-         <td style="width: 40px;">vec3</td>
-         <td style="width: 153px;">pointSizeAttenuation</td>
-         <td style="width: 0px;"></td>
-      </tr>
-      <tr>
-         <td style="width: 40px;">int</td>
-         <td style="width: 153px;">colorMode</td>
-         <td style="width: 0px;">x3d_PointColor, x3d_TextureColor, x3d_TextureAndPointColor</td>
-      </tr>
-   </tbody>
-</table>
+| Type  | Name                 | Comment                                                       |
+|-------|----------------------|---------------------------------------------------------------|
+| float | pointSizeScaleFactor |                                                               |
+| float | pointSizeMinValue    |                                                               |
+| float | pointSizeMaxValue    |                                                               |
+| vec3  | pointSizeAttenuation |                                                               |
+| int   | colorMode            | x3d\_PointColor, x3d\_TextureColor, x3d\_TextureAndPointColor |
 
 Uniform Struct x3d\_LinePropertiesParameters
 --------------------------------------------
 
-<table class=" table">
-   <tbody>
-      <tr>
-         <th>Type</th>
-         <th>Name</th>
-      </tr>
-      <tr>
-         <td>bool</td>
-         <td>applied</td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>linewidthScaleFactor</td>
-      </tr>
-      <tr>
-         <td>sampler2D</td>
-         <td>linetype</td>
-      </tr>
-   </tbody>
-</table>
+| Type      | Name                 |
+|-----------|----------------------|
+| bool      | applied              |
+| float     | linewidthScaleFactor |
+| sampler2D | linetype             |
 
 Uniform Struct x3d\_FillPropertiesParameters
 --------------------------------------------
 
-<table class=" table">
-   <tbody>
-      <tr>
-         <th>Type</th>
-         <th>Name</th>
-      </tr>
-      <tr>
-         <td>bool</td>
-         <td>filled</td>
-      </tr>
-      <tr>
-         <td>bool</td>
-         <td>hatched</td>
-      </tr>
-      <tr>
-         <td>vec3</td>
-         <td>hatchColor</td>
-      </tr>
-      <tr>
-         <td>sampler2D</td>
-         <td>hatchStyle</td>
-      </tr>
-   </tbody>
-</table>
+| Type      | Name       |
+|-----------|------------|
+| bool      | filled     |
+| bool      | hatched    |
+| vec3      | hatchColor |
+| sampler2D | hatchStyle |
 
 Uniform Struct x3d\_TextureCoordinateGeneratorParameters
 --------------------------------------------------------
 
-<table class=" table" style="width: 148px;">
-   <tbody>
-      <tr>
-         <th style="width: 44px;">Type</th>
-         <th style="width: 104px;">Name</th>
-      </tr>
-      <tr>
-         <td style="width: 44px;">int</td>
-         <td style="width: 104px;">mode</td>
-      </tr>
-      <tr>
-         <td style="width: 44px;">float</td>
-         <td style="width: 104px;">parameter [6]</td>
-      </tr>
-   </tbody>
-</table>
+| Type  | Name            |
+|-------|-----------------|
+| int   | mode            |
+| float | parameter \[6\] |
 
 ParticleSystem
 --------------
 
 If the shader node is part of a ParticleSystem node the following attributes are available if ParticleSystem.*geometryType* is POINT, LINE, TRIANGLE, QUAD, or SPRITE.
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Type</th>
-         <th>Name</th>
-         <th>Comment</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>attribute float</td>
-         <td>x3d_ParticleId</td>
-         <td>integer id of the particle</td>
-      </tr>
-      <tr>
-         <td>attribute float</td>
-         <td>x3d_ParticleLife</td>
-         <td>integer number of current life</td>
-      </tr>
-      <tr>
-         <td>attribute float</td>
-         <td>x3d_ParticleElapsedTime</td>
-         <td>elapsed time normalized in the range [0, 1]</td>
-      </tr>
-      <tr>
-         <td>attribute vec4</td>
-         <td>x3d_ParticlePosition</td>
-         <td>center coordinate of particle, in relation to x3d_Vertex</td>
-      </tr>
-   </tbody>
-</table>
+| Type            | Name                     | Comment                                                   |
+|-----------------|--------------------------|-----------------------------------------------------------|
+| attribute float | x3d\_ParticleId          | integer id of the particle                                |
+| attribute float | x3d\_ParticleLife        | integer number of current life                            |
+| attribute float | x3d\_ParticleElapsedTime | elapsed time normalized in the range \[0, 1\]             |
+| attribute vec4  | x3d\_ParticlePosition    | center coordinate of particle, in relation to x3d\_Vertex |
 
 If the ParticleSystem.*geometryType* is GEOMETRY the following uniforms are available.
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Type</th>
-         <th>Name</th>
-         <th>Comment</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>uniform x3d_ParticleParameters</td>
-         <td>x3d_Particle</td>
-         <td>See table »Uniform Struct x3d_ParticleParameters«</td>
-      </tr>
-   </tbody>
-</table>
+| Type                            | Name          | Comment                                            |
+|---------------------------------|---------------|----------------------------------------------------|
+| uniform x3d\_ParticleParameters | x3d\_Particle | See table »Uniform Struct x3d\_ParticleParameters« |
 
 ### Uniform Struct x3d\_ParticleParameters
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Type</th>
-         <th>Name</th>
-         <th>Comment</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>int</td>
-         <td>id</td>
-         <td>integer id of the particle</td>
-      </tr>
-      <tr>
-         <td>int</td>
-         <td>life</td>
-         <td>integer number of current life</td>
-      </tr>
-      <tr>
-         <td>float</td>
-         <td>elapsedTime</td>
-         <td>elapsed time normalized in the range [0, 1]</td>
-      </tr>
-   </tbody>
-</table>
+| Type  | Name        | Comment                                       |
+|-------|-------------|-----------------------------------------------|
+| int   | id          | integer id of the particle                    |
+| int   | life        | integer number of current life                |
+| float | elapsedTime | elapsed time normalized in the range \[0, 1\] |
 
 Built-in Constants
 ==================
