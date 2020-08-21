@@ -74,7 +74,9 @@ Understanding UTF8
 Using comments
 ==============
 
-**\# A Cylinder**
+```
+\# A Cylinder
+```
 
 - Comments start with a number-sign (**\#**) and extend to the end of the line
 
