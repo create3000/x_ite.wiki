@@ -151,7 +151,7 @@ A line is drawn between pairs of coordinate indexes:
 <table class=" table">
    <tbody>
       <tr>
-         <td>*coordIndex* \[ 1, 0, 3, 8, -1, 5, 9, 0, -1 \]</td>
+         <td><I>coordIndex</I> [ 1, 0, 3, 8, -1, 5, 9, 0, -1 ]</td>
          <td></td>
       </tr>
       <tr>
@@ -225,7 +225,7 @@ A triangle is drawn connecting sequences of coordinate indexes:
 <table class=" table">
    <tbody>
       <tr>
-         <td>*coordIndex* \[ 1, 0, 3, 8, -1, 5, 9, 0, -1 \]</td>
+         <td><I>coordIndex</I> [ 1, 0, 3, 8, -1, 5, 9, 0, -1 ]</td>
          <td></td>
       </tr>
       <tr>
