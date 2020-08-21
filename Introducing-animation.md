@@ -93,14 +93,14 @@ A **ROUTE** statement connects two nodes together using
 XML Encoding
 ------------
 
-```
+```xml
 <ROUTE fromNode='MySender' fromField='rotation_changed' toNode='MyReceiver' toField='set_rotation'/>
 ```
 
 Classic Encoding
 ----------------
 
-```
+```js
 ROUTE MySender.rotation_changed TO MyReceiver.set_rotation
 ```
 
