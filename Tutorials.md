@@ -33,7 +33,7 @@ Animation, sensors, and geometry
 - [Building shapes out of points, lines, and faces](https://github.com/create3000/x_ite/wiki/Building-shapes-out-of-points,-lines,-and-faces)
 - [Building elevation grids](https://github.com/create3000/x_ite/wiki/Building-elevation-grids)
 - [Building extruded shapes](https://github.com/create3000/x_ite/wiki/Building-extruded-shapes)
-- [Controlling color on coordinate-based geometry](http://create3000.de/users-guide/tutorials/controlling-color-on-coordinate-based-geometry/)
+- [Controlling color on coordinate-based geometry](https://github.com/create3000/x_ite/wiki/Controlling-color-on-coordinate-based-geometry)
 - [Controlling shading on coordinate-based geometry](http://create3000.de/users-guide/tutorials/controlling-shading-on-coordinate-based-geometry/)
 
 Textures, lights, and environment
