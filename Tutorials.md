@@ -20,7 +20,7 @@ Shapes, geometry, and appearance
 - [Introducing X3D](https://github.com/create3000/x_ite/wiki/Introducing-X3D)
 - [Building a X3D world](https://github.com/create3000/x_ite/wiki/Building-a-X3D-world)
 - [Building primitive shapes ](https://github.com/create3000/x_ite/wiki/Building-primitive-shapes)
-- [Transforming Shapes](http://create3000.de/transforming-shapes/)
+- [Transforming Shapes](https://github.com/create3000/x_ite/wiki/Transforming-Shapes)
 - [Controlling appearance with materials ](http://create3000.de/users-guide/tutorials/shapes-geometry-and-appearance-2/controlling-appearance-with-materials/)
 - [Grouping nodes ](http://create3000.de/users-guide/tutorials/shapes-geometry-and-appearance-2/grouping-nodes/)
 - [Naming nodes](http://create3000.de/users-guide/tutorials/shapes-geometry-and-appearance-2/naming-nodes/)
