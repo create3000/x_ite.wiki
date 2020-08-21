@@ -26,7 +26,7 @@
 
 * [Overview](https://github.com/create3000/x_ite/wiki/Tutorials)
 * Basic tutorials
-  * [Hello World!](https://github.com/create3000/x_ite/wiki/Hello,-World!)
+  * [Hello, World!](https://github.com/create3000/x_ite/wiki/Hello,-World!)
   * [Basic Nodes](https://github.com/create3000/x_ite/wiki/Basic-Nodes)
 * Shapes, geometry, and appearance
   * [Introducing X3D](https://github.com/create3000/x_ite/wiki/Introducing-X3D)
