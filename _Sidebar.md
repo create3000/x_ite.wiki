@@ -31,6 +31,7 @@
 * Shapes, geometry, and appearance
   * [Introducing X3D](https://github.com/create3000/x_ite/wiki/Introducing-X3D)
   * [Building a X3D world](https://github.com/create3000/x_ite/wiki/Building-a-X3D-world)
+  * [Building primitive shapes](https://github.com/create3000/x_ite/wiki/Building-primitive-shapes)
 * Animation, sensors, and geometry
 * Textures, lights, and environment
 * Scripts and prototypes
