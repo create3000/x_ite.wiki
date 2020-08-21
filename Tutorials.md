@@ -10,7 +10,7 @@ Let’s See What We Can Do…
 
 Simple, fast and efficient, our X3D tutorials give you all the tips and tricks to advance in the construction of your project.
 
-- [Hello World](https://github.com/create3000/x_ite/wiki/Hello,-World!)
+- [Hello, World](https://github.com/create3000/x_ite/wiki/Hello,-World!)
   - First let's go over to the »Hello World« tutorial, which displays a simple earth and the text »Hello World!«.
 - [A quick overview: basic nodes](https://github.com/create3000/x_ite/wiki/Basic-Nodes)
   - Here are the basic nodes described, which are often used in an X3D world.
