@@ -33,6 +33,8 @@ Basic Tutorials
 
 Shapes, geometry, and appearance
 
+* [Introducing X3D](https://github.com/create3000/x_ite/wiki/Introducing-X3D)
+
 Animation, sensors, and geometry
 
 Textures, lights, and environment
