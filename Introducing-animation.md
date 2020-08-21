@@ -115,124 +115,35 @@ Data types have names with a standard format, such as:
 
 - **SFString,****SFRotation,** or **MFColor**
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Character</th>
-         <th>Values</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>1</td>
-         <td>**S:** Single value  
-            **M:** Multiple values
-         </td>
-      </tr>
-      <tr>
-         <td>2</td>
-         <td>Always an **F** (for field)</td>
-      </tr>
-      <tr>
-         <td>remainder</td>
-         <td>Name of data type, such as **String, Rotation,** or **Color**</td>
-      </tr>
-   </tbody>
-</table>
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Data type</th>
-         <th>Meaning</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>SFBool, MFBool</td>
-         <td>Boolean, true or false value</td>
-      </tr>
-      <tr>
-         <td>SFColor, MFColor</td>
-         <td>RGB color value</td>
-      </tr>
-      <tr>
-         <td>SFColorRGBA, MFColorRGBA</td>
-         <td>RGBA color value</td>
-      </tr>
-      <tr>
-         <td>SFDouble, MFDouble</td>
-         <td>Double precision floating point value</td>
-      </tr>
-      <tr>
-         <td>SFFloat, MFFloat</td>
-         <td>Floating point value</td>
-      </tr>
-      <tr>
-         <td>SFImage, MFImage</td>
-         <td>Image value</td>
-      </tr>
-      <tr>
-         <td>SFInt32, MFInt32</td>
-         <td>Integer value</td>
-      </tr>
-      <tr>
-         <td>SFMatrix3d, MFMatrix3d</td>
-         <td>3×3 matrix value, double precision</td>
-      </tr>
-      <tr>
-         <td>SFMatrix3f, MFMatrix3f</td>
-         <td>3×3 matrix value</td>
-      </tr>
-      <tr>
-         <td>SFMatrix4d, MFMatrix4d</td>
-         <td>4×4 matrix value, double precision</td>
-      </tr>
-      <tr>
-         <td>SFMatrix4f, MFMatrix4f</td>
-         <td>4×4 matrix value</td>
-      </tr>
-      <tr>
-         <td>SFNode, MFNode</td>
-         <td>Node value</td>
-      </tr>
-      <tr>
-         <td>SFRotation, MFRotation</td>
-         <td>Rotation value</td>
-      </tr>
-      <tr>
-         <td>SFString, MFString</td>
-         <td>Text string value</td>
-      </tr>
-      <tr>
-         <td>SFTime, MFTime</td>
-         <td>Time value</td>
-      </tr>
-      <tr>
-         <td>SFVec2d, MFVec2d</td>
-         <td>XY floating point value, double precision</td>
-      </tr>
-      <tr>
-         <td>SFVec2f, MFVec2f</td>
-         <td>XY floating point value</td>
-      </tr>
-      <tr>
-         <td>SFVec3d, MFVec3d</td>
-         <td>XYZ floating point value, double precision</td>
-      </tr>
-      <tr>
-         <td>SFVec3f, MFVec3f</td>
-         <td>XYZ floating point value</td>
-      </tr>
-      <tr>
-         <td>SFVec4d, MFVec4d</td>
-         <td>XYZW floating point value, double precision</td>
-      </tr>
-      <tr>
-         <td>SFVec4f, MFVec4f</td>
-         <td>XYZW floating point value</td>
-      </tr>
-   </tbody>
-</table>
+| Character | Values                                                                |
+|-----------|-----------------------------------------------------------------------|
+| 1         | \*\*S:\*\* Single value \*\*M:\*\* Multiple values                    |
+| 2         | Always an \*\*F\*\* (for field)                                       |
+| remainder | Name of data type, such as \*\*String, Rotation,\*\* or \*\*Color\*\* |
+
+| Data type                | Meaning                                     |
+|--------------------------|---------------------------------------------|
+| SFBool, MFBool           | Boolean, true or false value                |
+| SFColor, MFColor         | RGB color value                             |
+| SFColorRGBA, MFColorRGBA | RGBA color value                            |
+| SFDouble, MFDouble       | Double precision floating point value       |
+| SFFloat, MFFloat         | Floating point value                        |
+| SFImage, MFImage         | Image value                                 |
+| SFInt32, MFInt32         | Integer value                               |
+| SFMatrix3d, MFMatrix3d   | 3×3 matrix value, double precision          |
+| SFMatrix3f, MFMatrix3f   | 3×3 matrix value                            |
+| SFMatrix4d, MFMatrix4d   | 4×4 matrix value, double precision          |
+| SFMatrix4f, MFMatrix4f   | 4×4 matrix value                            |
+| SFNode, MFNode           | Node value                                  |
+| SFRotation, MFRotation   | Rotation value                              |
+| SFString, MFString       | Text string value                           |
+| SFTime, MFTime           | Time value                                  |
+| SFVec2d, MFVec2d         | XY floating point value, double precision   |
+| SFVec2f, MFVec2f         | XY floating point value                     |
+| SFVec3d, MFVec3d         | XYZ floating point value, double precision  |
+| SFVec3f, MFVec3f         | XYZ floating point value                    |
+| SFVec4d, MFVec4d         | XYZW floating point value, double precision |
+| SFVec4f, MFVec4f         | XYZW floating point value                   |
 
 Following naming conventions
 ============================
