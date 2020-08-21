@@ -195,7 +195,7 @@ Interpolation fills in values between your key values:
          <td>0.0 0.0 0.0</td>
       </tr>
       <tr>
-         <td style="text-align: right;"></I>0.1<I></td>
+         <td style="text-align: right;"><I>0.1</I></td>
          <td><I>0.4 0.1 0.0</I></td>
       </tr>
       <tr>
