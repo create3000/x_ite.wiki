@@ -1,4 +1,4 @@
-Hello World!
+Hello, World!
 ============
 
 In this tutorial, you will learn how to create a simple hello world scene with X3D. Firstly, let explains some of the X3D basics.
@@ -14,7 +14,7 @@ In this tutorial, you will learn how to create a simple hello world scene with X
 Example
 -------
 
-[![Hello World Image](https://create3000.github.io/media/tutorials/hello-world/hello-world.png)](https://create3000.github.io/media/tutorials/hello-world/example.html)
+[![Hello World Image](https://create3000.github.io/media/tutorials/hello-world/screenshot.png)](https://create3000.github.io/media/tutorials/hello-world/example.html)
 
 [View scene in this window.](https://create3000.github.io/media/tutorials/hello-world/example.html)
 
