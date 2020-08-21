@@ -37,6 +37,7 @@
   * [Grouping nodes](https://github.com/create3000/x_ite/wiki/Grouping-nodes)
   * [Naming nodes](https://github.com/create3000/x_ite/wiki/Naming-nodes)
 * Animation, sensors, and geometry
+  * [http://create3000.de/users-guide/tutorials/introducing-animation/](https://github.com/create3000/x_ite/wiki/Introducing-animation)
 * Textures, lights, and environment
 * Scripts and prototypes
 * Optimize your scene
