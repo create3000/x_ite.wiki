@@ -25,24 +25,15 @@
 **Tutorials**
 
 * [Overview](https://github.com/create3000/x_ite/wiki/Tutorials)
-
-Basic Tutorials
-
-* [Hello World!](https://github.com/create3000/x_ite/wiki/Hello-World!)
-* [Basic Nodes](https://github.com/create3000/x_ite/wiki/Basic-Nodes)
-
-Shapes, geometry, and appearance
-
-* [Introducing X3D](https://github.com/create3000/x_ite/wiki/Introducing-X3D)
-* [Building a X3D world](https://github.com/create3000/x_ite/wiki/Building-a-X3D-world)
-
-Animation, sensors, and geometry
-
-Textures, lights, and environment
-
-Scripts and prototypes
-
-Optimize Your Scene
-
-* [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
-* [Increasing Rendering Speed](https://github.com/create3000/x_ite/wiki/Increasing-Rendering-Speed)
+  * Basic Tutorials
+  * [Hello World!](https://github.com/create3000/x_ite/wiki/Hello-World!)
+  * [Basic Nodes](https://github.com/create3000/x_ite/wiki/Basic-Nodes)
+  * Shapes, geometry, and appearance
+  * [Introducing X3D](https://github.com/create3000/x_ite/wiki/Introducing-X3D)
+  * [Building a X3D world](https://github.com/create3000/x_ite/wiki/Building-a-X3D-world)
+  * Animation, sensors, and geometry
+  * Textures, lights, and environment
+  * Scripts and prototypes
+  * Optimize Your Scene
+  * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
+  * [Increasing Rendering Speed](https://github.com/create3000/x_ite/wiki/Increasing-Rendering-Speed)
