@@ -315,23 +315,23 @@ Using other types of interpolators
    <tbody>
       <tr>
          <td>Animate position</td>
-         <td>[PositionInterpolator](http://create3000.de/users-guide/components/interpolation/positioninterpolator/)</td>
+         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#PositionInterpolator">PositionInterpolator</a></td>
       </tr>
       <tr>
          <td>Animate rotation</td>
-         <td>[OrientationInterpolator](http://create3000.de/users-guide/components/interpolation/orientationinterpolator/)</td>
+         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#OrientationInterpolator">OrientationInterpolator</a></td>
       </tr>
       <tr>
          <td>Animate scale</td>
-         <td>[PositionInterpolator](http://create3000.de/users-guide/components/interpolation/positioninterpolator/)</td>
+         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#PositionInterpolator">PositionInterpolator</a></td>
       </tr>
       <tr>
          <td>Animate color</td>
-         <td>[ColorInterpolator](http://create3000.de/users-guide/components/interpolation/colorinterpolator/)</td>
+         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#ColorInterpolator">ColorInterpolator</a></td>
       </tr>
       <tr>
          <td>Animate transparency</td>
-         <td>[ScalarInterpolator](http://create3000.de/users-guide/components/interpolation/scalarinterpolator/)</td>
+         <td><a href="https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/interp.html#ScalarInterpolator">ScalarInterpolator</a></td>
       </tr>
    </tbody>
 </table>
