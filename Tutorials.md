@@ -23,7 +23,7 @@ Shapes, geometry, and appearance
 - [Transforming Shapes](https://github.com/create3000/x_ite/wiki/Transforming-Shapes)
 - [Controlling appearance with materials ](https://github.com/create3000/x_ite/wiki/Controlling-appearance-with-materials)
 - [Grouping nodes ](https://github.com/create3000/x_ite/wiki/Grouping-nodes)
-- [Naming nodes](http://create3000.de/users-guide/tutorials/shapes-geometry-and-appearance-2/naming-nodes/)
+- [Naming nodes](https://github.com/create3000/x_ite/wiki/Naming-nodes)
 
 Animation, sensors, and geometry
 
