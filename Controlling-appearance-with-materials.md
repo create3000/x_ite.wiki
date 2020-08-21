@@ -118,54 +118,19 @@ Colors specify:
 - A mixture of red, green, and blue light
 - Values between 0.0 (none) and 1.0 (lots)
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Color</th>
-         <th>Red</th>
-         <th>Green</th>
-         <th>Blue</th>
-         <th>Result</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>White</td>
-         <td>1.0</td>
-         <td>1.0</td>
-         <td>1.0</td>
-         <td style="background-color: #ffffff;"><img src="https://via.placeholder.com/15/ffffff/000000?text=+" alt="white"/></td>
-      </tr>
-      <tr>
-         <td>Red</td>
-         <td>1.0</td>
-         <td>0.0</td>
-         <td>0.0</td>
-         <td style="background-color: #ff0000;"><img src="https://via.placeholder.com/15/ff0000/000000?text=+" alt="red"/></td>
-      </tr>
-      <tr>
-         <td>Yellow</td>
-         <td>1.0</td>
-         <td>1.0</td>
-         <td>0.0</td>
-         <td style="background-color: #fff000;"><img src="https://via.placeholder.com/15/fff000/000000?text=+" alt="yellow"/></td>
-      </tr>
-      <tr>
-         <td>Cyan</td>
-         <td>0.0</td>
-         <td>1.0</td>
-         <td>1.0</td>
-         <td style="background-color: #00ffff;"><img src="https://via.placeholder.com/15/00ffff/000000?text=+" alt="cyan"/></td>
-      </tr>
-      <tr>
-         <td>Brown</td>
-         <td>0.5</td>
-         <td>0.2</td>
-         <td>0</td>
-         <td style="background-color: #692929;"><img src="https://via.placeholder.com/15/692929/000000?text=+" alt="brown"/></td>
-      </tr>
-   </tbody>
-</table>
+| Color  | Red | Green | Blue | Result      |
+|--------|-----|-------|------|-------------|
+| White  | 1.0 | 1.0   | 1.0  | ![white][]  |
+| Red    | 1.0 | 0.0   | 0.0  | ![red][]    |
+| Yellow | 1.0 | 1.0   | 0.0  | ![yellow][] |
+| Cyan   | 0.0 | 1.0   | 1.0  | ![cyan][]   |
+| Brown  | 0.5 | 0.2   | 0    | ![brown][]  |
+
+  [white]: https://via.placeholder.com/15/ffffff/000000?text=+
+  [red]: https://via.placeholder.com/15/ff0000/000000?text=+
+  [yellow]: https://via.placeholder.com/15/fff000/000000?text=+
+  [cyan]: https://via.placeholder.com/15/00ffff/000000?text=+
+  [brown]: https://via.placeholder.com/15/692929/000000?text=+
 
 Syntax: Material
 ================
