@@ -38,7 +38,7 @@ Animation, sensors, and geometry
 
 Textures, lights, and environment
 
-- [Mapping textures](http://create3000.de/users-guide/tutorials/mapping-textures/)
+- [Mapping textures](https://github.com/create3000/x_ite/wiki/Mapping-textures)
 - [Controlling how textures are mapped](http://create3000.de/users-guide/tutorials/controlling-how-textures-are-mapped/)
 - [Lighting your world](http://create3000.de/users-guide/tutorials/lighting-your-world/)
 - [Adding backgrounds](http://create3000.de/users-guide/tutorials/adding-backgrounds/)
