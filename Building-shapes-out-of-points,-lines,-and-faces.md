@@ -148,30 +148,12 @@ A line is drawn between pairs of coordinate indexes:
 - **-1** marks a break in the line
 - A line is not automatically drawn from the last index back to the first
 
-<table class=" table">
-   <tbody>
-      <tr>
-         <td><I>coordIndex</I> [ 1, 0, 3, 8, -1, 5, 9, 0, -1 ]</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>1, 0, 3, 8,</td>
-         <td>Draw line from 1 to 0 to 3 to 8</td>
-      </tr>
-      <tr>
-         <td>-1,</td>
-         <td>End line, start next</td>
-      </tr>
-      <tr>
-         <td>5, 9, 0</td>
-         <td>Draw line from 5 to 9 to 0</td>
-      </tr>
-      <tr>
-         <td>-1</td>
-         <td>End line</td>
-      </tr>
-   </tbody>
-</table>
+|                                                |                                 |
+|------------------------------------------------|---------------------------------|
+| *coordIndex* \[ 1, 0, 3, 8, -1, 5, 9, 0, -1 \] |                                 |
+| 1, 0, 3, 8,                                    | Draw line from 1 to 0 to 3 to 8 |
+| -1,                                            | End line, start next            |
+| 5, 9, 0                                        | Draw line from 5 to 9 to 0      |
 
 Syntax: IndexedFaceSet
 ======================
@@ -222,30 +204,13 @@ A triangle is drawn connecting sequences of coordinate indexes:
 - **-1** marks a break in the sequence
 - Each face is automatically closed, connecting the last index back to the first
 
-<table class=" table">
-   <tbody>
-      <tr>
-         <td><I>coordIndex</I> [ 1, 0, 3, 8, -1, 5, 9, 0, -1 ]</td>
-         <td></td>
-      </tr>
-      <tr>
-         <td>1, 0, 3, 8</td>
-         <td>Draw face from 1 to 0 to 3 to 8 to 1</td>
-      </tr>
-      <tr>
-         <td>-1,</td>
-         <td>End face, start next</td>
-      </tr>
-      <tr>
-         <td>5, 9, 0</td>
-         <td>Draw face from 5 to 9 to 0 to 5</td>
-      </tr>
-      <tr>
-         <td>-1</td>
-         <td>End face</td>
-      </tr>
-   </tbody>
-</table>
+|                                                |                                      |
+|------------------------------------------------|--------------------------------------|
+| *coordIndex* \[ 1, 0, 3, 8, -1, 5, 9, 0, -1 \] |                                      |
+| 1, 0, 3, 8                                     | Draw face from 1 to 0 to 3 to 8 to 1 |
+| -1,                                            | End face, start next                 |
+| 5, 9, 0                                        | Draw face from 5 to 9 to 0 to 5      |
+| -1                                             | End face                             |
 
 Syntax: IndexedFaceSet
 ======================
