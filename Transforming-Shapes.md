@@ -160,28 +160,11 @@ Specifying rotation axes
 
 Typical rotations are about the X, Y, or Z axes:
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Rotate about</th>
-         <th>Axis</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>X-Axis</td>
-         <td>1.0 0.0 0.0</td>
-      </tr>
-      <tr>
-         <td>Y-Axis</td>
-         <td>0.0 1.0 0.0</td>
-      </tr>
-      <tr>
-         <td>Z-Axis</td>
-         <td>0.0 0.0 1.0</td>
-      </tr>
-   </tbody>
-</table>
+| Rotate about | Axis        |
+|--------------|-------------|
+| X-Axis       | 1.0 0.0 0.0 |
+| Y-Axis       | 0.0 1.0 0.0 |
+| Z-Axis       | 0.0 0.0 1.0 |
 
 Using the Right-Hand Rule
 =========================
