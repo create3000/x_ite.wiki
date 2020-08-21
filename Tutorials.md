@@ -10,9 +10,9 @@ Let’s See What We Can Do…
 
 Simple, fast and efficient, our X3D tutorials give you all the tips and tricks to advance in the construction of your project.
 
-- [Hello World](http://create3000.de/titania/tutorials/hello-world/)
+- [Hello World](https://github.com/create3000/x_ite/wiki/Hello-World!)
   - First let's go over to the »Hello World« tutorial, which displays a simple earth and the text »Hello World!«.
-- [A quick overview: basic nodes](http://create3000.de/titania/tutorials/basic-nodes/)
+- [A quick overview: basic nodes](https://github.com/create3000/x_ite/wiki/Basic-Nodes)
   - Here are the basic nodes described, which are often used in an X3D world.
 
 Shapes, geometry, and appearance
@@ -58,9 +58,9 @@ Scripts and prototypes
 
 Some words about optimizing a scene
 
-- [Improve Performance](http://create3000.de/titania/tutorials/improving-performance/)
+- [Improve Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
   - To optimize a scene is an important task when creating an X3D scene. There are several ways to improve performance.
-- [Increasing Rendering Speed](http://create3000.de/titania/tutorials/increasing-rendering-speed/)
+- [Increasing Rendering Speed](https://github.com/create3000/x_ite/wiki/Increasing-Rendering-Speed)
   - Using WebGL and JavaScript needs to look at speed all the time. Learn ways to increase rendering speed.
 
 See Also
