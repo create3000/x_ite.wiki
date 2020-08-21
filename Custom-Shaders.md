@@ -247,7 +247,7 @@ X3D field types to GLSL data types
          <td></td>
       </tr>
       <tr>
-         <td colspan="4">- - - - - -
+         <td colspan="4"><hr/>
          </td>
       </tr>
       <tr>
@@ -383,7 +383,7 @@ A ComposedShader defines a number of special variables for the various shader st
          <td>x3d_Points, x3d_Lines, x3d_Geometry2D, x3d_Geometry3D</td>
       </tr>
       <tr>
-         <td colspan="3">- - - - - -
+         <td colspan="3"><hr/>
          </td>
       </tr>
       <tr>
@@ -442,7 +442,7 @@ A ComposedShader defines a number of special variables for the various shader st
          <td>see table »Uniform Struct x3d_LightSourceParameters«</td>
       </tr>
       <tr>
-         <td colspan="3">- - - - - -
+         <td colspan="3"><hr/>
          </td>
       </tr>
       <tr>
@@ -461,7 +461,7 @@ A ComposedShader defines a number of special variables for the various shader st
          <td>set if x3d_SeparateBackColor is true</td>
       </tr>
       <tr>
-         <td colspan="3">- - - - - -
+         <td colspan="3"><hr/>
          </td>
       </tr>
       <tr>
@@ -490,7 +490,7 @@ A ComposedShader defines a number of special variables for the various shader st
          <td>see table »Uniform Struct x3d_TextureCoordinateGeneratorParameters«</td>
       </tr>
       <tr>
-         <td colspan="3">- - - - - -
+         <td colspan="3"><hr/>
          </td>
       </tr>
       <tr>
@@ -524,7 +524,7 @@ A ComposedShader defines a number of special variables for the various shader st
          <td>transformation matrix of the camera</td>
       </tr>
       <tr>
-         <td colspan="3">- - - - - -
+         <td colspan="3"><hr/>
          </td>
       </tr>
       <tr>
@@ -688,7 +688,7 @@ Some built-in variables are enumerated and have special values and meanings. The
          <td style="width: 369.933px;">defined</td>
       </tr>
       <tr>
-         <td colspan="5" style="width: 1036px;">- - - - - -
+         <td colspan="5" style="width: 1036px;"><hr/>
          </td>
       </tr>
       <tr>
@@ -699,7 +699,7 @@ Some built-in variables are enumerated and have special values and meanings. The
          <td style="width: 369.933px;">defined if logarithmic depth buffer is enabled in [browser options](http://create3000.de/users-guide/ecmascript-object-and-function-definitions/browser-services/#browser-object).</td>
       </tr>
       <tr>
-         <td colspan="5" style="width: 1036px;">- - - - - -
+         <td colspan="5" style="width: 1036px;"><hr/>
          </td>
       </tr>
       <tr>
@@ -731,7 +731,7 @@ Some built-in variables are enumerated and have special values and meanings. The
          <td style="width: 369.933px;">appears on Geometry3D nodes and other 3D nodes</td>
       </tr>
       <tr>
-         <td colspan="5" style="width: 1036px;">- - - - - -
+         <td colspan="5" style="width: 1036px;"><hr/>
          </td>
       </tr>
       <tr>
@@ -742,7 +742,7 @@ Some built-in variables are enumerated and have special values and meanings. The
          <td style="width: 369.933px;"></td>
       </tr>
       <tr>
-         <td colspan="5" style="width: 1036px;">- - - - - -
+         <td colspan="5" style="width: 1036px;"><hr/>
          </td>
       </tr>
       <tr>
@@ -767,7 +767,7 @@ Some built-in variables are enumerated and have special values and meanings. The
          <td style="width: 369.933px;"></td>
       </tr>
       <tr>
-         <td colspan="5" style="width: 1036px;">- - - - - -
+         <td colspan="5" style="width: 1036px;"><hr/>
          </td>
       </tr>
       <tr>
@@ -799,7 +799,7 @@ Some built-in variables are enumerated and have special values and meanings. The
          <td style="width: 369.933px;"></td>
       </tr>
       <tr>
-         <td colspan="5" style="width: 1036px;">- - - - - -
+         <td colspan="5" style="width: 1036px;"><hr/>
          </td>
       </tr>
       <tr>
@@ -831,7 +831,7 @@ Some built-in variables are enumerated and have special values and meanings. The
          <td style="width: 369.933px;"></td>
       </tr>
       <tr>
-         <td colspan="5" style="width: 1036px;">- - - - - -
+         <td colspan="5" style="width: 1036px;"><hr/>
          </td>
       </tr>
       <tr>
