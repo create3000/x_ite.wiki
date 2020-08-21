@@ -153,32 +153,12 @@ Billboard rotation axes
 - A standard rotation axis limits rotation to spin about that axis
 - A zero rotation axis enables rotation around any axis
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>Rotate about</th>
-         <th>Axis</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>X-Axis</td>
-         <td>1.0 0.0 0.0</td>
-      </tr>
-      <tr>
-         <td>Y-Axis</td>
-         <td>0.0 1.0 0.0</td>
-      </tr>
-      <tr>
-         <td>Z-Axis</td>
-         <td>0.0 0.0 1.0</td>
-      </tr>
-      <tr>
-         <td>Any Axis</td>
-         <td>0.0 0.0 0.0</td>
-      </tr>
-   </tbody>
-</table>
+| Rotate about | Axis        |
+|--------------|-------------|
+| X-Axis       | 1.0 0.0 0.0 |
+| Y-Axis       | 0.0 1.0 0.0 |
+| Z-Axis       | 0.0 0.0 1.0 |
+| Any Axis     | 0.0 0.0 0.0 |
 
 A sample billboard group
 ========================
