@@ -59,6 +59,7 @@
   * [Controlling detail](https://github.com/create3000/x_ite/wiki/Controlling-detail)
   * [Introducing script use](https://github.com/create3000/x_ite/wiki/Introducing-script-use)
   * [Writing program scripts with ECMAScript](https://github.com/create3000/x_ite/wiki/Writing-program-scripts-with-ECMAScript)
+  * [Creating new node types](https://github.com/create3000/x_ite/wiki/Creating-new-node-types)
 * Optimize your scene
   * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
   * [Increasing Rendering Speed](https://github.com/create3000/x_ite/wiki/Increasing-Rendering-Speed)
