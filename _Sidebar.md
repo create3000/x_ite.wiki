@@ -56,6 +56,7 @@
   * [Controlling navigation](https://github.com/create3000/x_ite/wiki/Controlling-navigation)
   * [Sensing the viewer](https://github.com/create3000/x_ite/wiki/Sensing-the-viewer)
 * Scripts and prototypes
+  * [Controlling detail](https://github.com/create3000/x_ite/wiki/Controlling-detail)
 * Optimize your scene
   * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
   * [Increasing Rendering Speed](https://github.com/create3000/x_ite/wiki/Increasing-Rendering-Speed)
