@@ -50,6 +50,7 @@
   * [Controlling how textures are mapped](https://github.com/create3000/x_ite/wiki/Controlling-how-textures-are-mapped)
   * [Lighting your world](https://github.com/create3000/x_ite/wiki/Lighting-your-world)
   * [Adding backgrounds](https://github.com/create3000/x_ite/wiki/Adding-backgrounds)
+  * [Adding fog](https://github.com/create3000/x_ite/wiki/Adding-fog)
 * Scripts and prototypes
 * Optimize your scene
   * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
