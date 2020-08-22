@@ -43,7 +43,7 @@ Textures, lights, and environment
 - [Lighting your world](https://github.com/create3000/x_ite/wiki/Lighting-your-world)
 - [Adding backgrounds](https://github.com/create3000/x_ite/wiki/Adding-backgrounds)
 - [Adding fog](https://github.com/create3000/x_ite/wiki/Adding-fog)
-- [Adding sound](http://create3000.de/users-guide/tutorials/adding-sound/)
+- [Adding sound](https://github.com/create3000/x_ite/wiki/Adding-sound)
 - [Controlling the viewpoint](http://create3000.de/users-guide/tutorials/controlling-the-viewpoint/)
 - [Controlling navigation](http://create3000.de/users-guide/tutorials/controlling-navigation/)
 - [Sensing the viewer](http://create3000.de/users-guide/tutorials/sensing-the-viewer/)
