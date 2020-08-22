@@ -1,3 +1,13 @@
+X\_ITE v4.6.11 released
+=======================
+
+*Leipzig, 22st August 2020*: With this release we introduce our new web site, it is now hosted on GitHub and has a clean and slick layout now. We also moved the code hosting to create3000.github.io, so make sure to update your X\_ITE urls for CSS and JS.
+
+Bug fixes
+---------
+
+- Updated dependencies.
+
 X\_ITE v4.6.10 released
 =======================
 
