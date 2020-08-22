@@ -52,6 +52,7 @@
   * [Adding backgrounds](https://github.com/create3000/x_ite/wiki/Adding-backgrounds)
   * [Adding fog](https://github.com/create3000/x_ite/wiki/Adding-fog)
   * [Adding sound](https://github.com/create3000/x_ite/wiki/Adding-sound)
+  * [Controlling the viewpoint](https://github.com/create3000/x_ite/wiki/Controlling-the-viewpoint)
 * Scripts and prototypes
 * Optimize your scene
   * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
