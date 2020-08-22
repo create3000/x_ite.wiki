@@ -47,6 +47,7 @@
   * [Controlling shading on coordinate-based geometry](https://github.com/create3000/x_ite/wiki/Controlling-shading-on-coordinate-based-geometry)
 * Textures, lights, and environment
   * [Mapping textures](https://github.com/create3000/x_ite/wiki/Mapping-textures)
+  * [Controlling how textures are mapped](https://github.com/create3000/x_ite/wiki/Controlling-how-textures-are-mapped)
 * Scripts and prototypes
 * Optimize your scene
   * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
