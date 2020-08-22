@@ -54,6 +54,7 @@
   * [Adding sound](https://github.com/create3000/x_ite/wiki/Adding-sound)
   * [Controlling the viewpoint](https://github.com/create3000/x_ite/wiki/Controlling-the-viewpoint)
   * [Controlling navigation](https://github.com/create3000/x_ite/wiki/Controlling-navigation)
+  * [Sensing the viewer](https://github.com/create3000/x_ite/wiki/Sensing-the-viewer)
 * Scripts and prototypes
 * Optimize your scene
   * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
