@@ -46,7 +46,7 @@ Textures, lights, and environment
 - [Adding sound](https://github.com/create3000/x_ite/wiki/Adding-sound)
 - [Controlling the viewpoint](https://github.com/create3000/x_ite/wiki/Controlling-the-viewpoint)
 - [Controlling navigation](https://github.com/create3000/x_ite/wiki/Controlling-navigation)
-- [Sensing the viewer](http://create3000.de/users-guide/tutorials/sensing-the-viewer/)
+- [Sensing the viewer](https://github.com/create3000/x_ite/wiki/Sensing-the-viewer)
 
 Scripts and prototypes
 
