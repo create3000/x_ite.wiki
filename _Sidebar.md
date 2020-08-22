@@ -51,6 +51,7 @@
   * [Lighting your world](https://github.com/create3000/x_ite/wiki/Lighting-your-world)
   * [Adding backgrounds](https://github.com/create3000/x_ite/wiki/Adding-backgrounds)
   * [Adding fog](https://github.com/create3000/x_ite/wiki/Adding-fog)
+  * [Adding sound](https://github.com/create3000/x_ite/wiki/Adding-sound)
 * Scripts and prototypes
 * Optimize your scene
   * [Improving Performance](https://github.com/create3000/x_ite/wiki/Improving-Performance)
