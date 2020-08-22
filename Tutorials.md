@@ -50,7 +50,7 @@ Textures, lights, and environment
 
 Scripts and prototypes
 
-- [Controlling detail](http://create3000.de/users-guide/tutorials/controlling-detail/)
+- [Controlling detail](https://github.com/create3000/x_ite/wiki/Controlling-detail)
 - [Introducing script use](http://create3000.de/users-guide/tutorials/introducing-script-use/)
 - [Writing program scripts with ECMAScript](http://create3000.de/users-guide/tutorials/writing-program-scripts-with-ecmascript/)
 - [Creating new node types](http://create3000.de/creating-new-node-types/)
