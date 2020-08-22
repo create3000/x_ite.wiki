@@ -52,7 +52,7 @@ Scripts and prototypes
 
 - [Controlling detail](https://github.com/create3000/x_ite/wiki/Controlling-detail)
 - [Introducing script use](https://github.com/create3000/x_ite/wiki/Introducing-script-use)
-- [Writing program scripts with ECMAScript](http://create3000.de/users-guide/tutorials/writing-program-scripts-with-ecmascript/)
+- [Writing program scripts with ECMAScript](https://github.com/create3000/x_ite/wiki/Writing-program-scripts-with-ECMAScript)
 - [Creating new node types](http://create3000.de/creating-new-node-types/)
 - [Providing information about your world](http://create3000.de/users-guide/tutorials/providing-information-about-your-world/)
 
