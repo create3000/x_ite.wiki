@@ -1,4 +1,4 @@
-**X_ITE**
+**X_ITE X3D Browser**
 
 * [Getting Started](https://github.com/create3000/x_ite/wiki)
 * [What's New](https://github.com/create3000/x_ite/wiki/What's-New)
