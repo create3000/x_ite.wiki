@@ -165,7 +165,11 @@ Shape {
 }
 ```
 
-\[X3DCanvas src="http://media.create3000.de/tutorials/elevation-grid.x3dv" class="example"\]\[/X3DCanvas\]
+[![Elevation Grid](https://create3000.github.io/media/tutorials/scenes/elevation-grid/screenshot.png)](https://create3000.github.io/media/tutorials/scenes/elevation-grid/example.html)
+
+[View scene in this window.](https://create3000.github.io/media/tutorials/scenes/elevation-grid/example.html)
+
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/elevation-grid/elevation-grid)
 
 Summary
 =======
