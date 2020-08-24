@@ -136,7 +136,11 @@ Shape {
 }
 ```
 
-\[X3DCanvas src="http://media.create3000.de/tutorials/cylinder1.x3dv" class="example"\]\[/X3DCanvas\]
+[![Cylinder](https://create3000.github.io/media/tutorials/scenes/cylinder1/screenshot.png)](https://create3000.github.io/media/tutorials/scenes/cylinder1/example.html)
+
+[View scene in this window.](https://create3000.github.io/media/tutorials/scenes/cylinder1/example.html)
+
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/cylinder1/cylinder1.zip)
 
 Building multiple shapes
 ========================
@@ -202,7 +206,11 @@ Shape {
 ...
 ```
 
-\[X3DCanvas src="http://media.create3000.de/tutorials/multiple-shapes.x3dv" class="example"\]\[/X3DCanvas\]
+[![Multiple Shapes](https://create3000.github.io/media/tutorials/scenes/multiple-shapes/screenshot.png)](https://create3000.github.io/media/tutorials/scenes/multiple-shapes/example.html)
+
+[View scene in this window.](https://create3000.github.io/media/tutorials/scenes/multiple-shapes/example.html)
+
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/multiple-shapes/multiple-shapes.zip)
 
 Summary
 =======
