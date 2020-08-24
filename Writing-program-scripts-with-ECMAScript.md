@@ -465,7 +465,11 @@ ROUTE Clock.fraction_changed TO Bouncer.set_fraction
 ROUTE Bouncer.value_changed  TO Ball.set_translation
 ```
 
-\[X3DCanvas src="http://media.create3000.de/tutorials/bouncer.x3dv" class="example"\]\[/X3DCanvas\]
+[![Bouncer](https://create3000.github.io/media/tutorials/scenes/bouncer/screenshot.png)](https://create3000.github.io/media/tutorials/scenes/bouncer/example.html)
+
+[View scene in this window.](https://create3000.github.io/media/tutorials/scenes/bouncer/example.html)
+
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/bouncer/bouncer.zip)
 
 Building user interfaces
 ========================
