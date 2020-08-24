@@ -14,7 +14,7 @@ If you ever get in trouble, please [file a bug](https://github.com/create3000/x_
 X3D Examples
 ============
 
-<table>
+<table class="examples">
   <tr>
     <td>
       <a href="https://create3000.github.io/media/examples/X3D/Appartment/example.html" title="Appartment">
