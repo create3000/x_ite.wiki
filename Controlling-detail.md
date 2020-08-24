@@ -120,7 +120,11 @@ LOD {
 }
 ```
 
-\[X3DCanvas src="http://media.create3000.de/tutorials/lod.x3dv" class="example"\]\[/X3DCanvas\]
+[![LOD](https://create3000.github.io/media/tutorials/scenes/lod/screenshot.png)](https://create3000.github.io/media/tutorials/scenes/lod/example.html)
+
+[View scene in this window.](https://create3000.github.io/media/tutorials/scenes/lod/example.html)
+
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/lod/lod.zip)
 
 Summary
 =======
