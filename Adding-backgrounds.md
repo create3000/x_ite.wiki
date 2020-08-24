@@ -141,7 +141,11 @@ DEF Summer Background {
 Example
 -------
 
-\[X3DCanvas src="http://media.create3000.de/tutorials/background1.x3dv" class="example"\]\[/X3DCanvas\]
+[![Background 1](https://create3000.github.io/media/tutorials/scenes/background1/screenshot.png)](https://create3000.github.io/media/tutorials/scenes/background1/example.html)
+
+[View scene in this window.](https://create3000.github.io/media/tutorials/scenes/background1/example.html)
+
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/background1/hello-world.zip)
 
 Syntax: Background
 ==================
