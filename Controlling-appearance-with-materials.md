@@ -184,7 +184,7 @@ Shape {
 
 [View scene in this window.](https://create3000.github.io/media/tutorials/scenes/box1/example.html)
 
-[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/box1/multiple-shapes.zip)
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/box1/box1.zip)
 
 Summary
 =======
