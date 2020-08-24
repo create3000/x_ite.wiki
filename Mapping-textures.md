@@ -170,8 +170,8 @@ XML Encoding
 <Shape>
   <Appearance>
     <Material/>
-    <ImageTexture
-        url='"wood.jpg"'
+    <MovieTexture
+        url='"movie.mp4"'
         loop='true'
         speed='1.0'
         startTime='0.0'
