@@ -145,7 +145,7 @@ Example
 
 [View scene in this window.](https://create3000.github.io/media/tutorials/scenes/background1/example.html)
 
-[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/background1/hello-world.zip)
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/background1/background1.zip)
 
 Syntax: Background
 ==================
