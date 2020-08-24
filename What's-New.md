@@ -7,6 +7,7 @@ Bug fixes
 ---------
 
 - Updated dependencies.
+- Fixed bug with Geometry2D in Safari.
 
 X\_ITE v4.6.10 released
 =======================
