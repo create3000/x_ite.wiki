@@ -169,7 +169,7 @@ Shape {
 
 [View scene in this window.](https://create3000.github.io/media/tutorials/scenes/elevation-grid/example.html)
 
-[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/elevation-grid/elevation-grid)
+[Download ZIP Archive](https://create3000.github.io/media/tutorials/scenes/elevation-grid/elevation-grid.zip)
 
 Summary
 =======
