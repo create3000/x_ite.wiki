@@ -35,7 +35,7 @@ Texture coordinates and texture coordinate indexes specify a texture piece shape
 |------------------------|---------------------------------|
 | ![Texture Mapping 1][] | 0.0 0.0 1.0 0.0 1.0 1.0 0.0 1.0 |
 
-  [Texture Mapping 1]: ../../../uploads/2018/03/texture-mapping-1.png
+  [Texture Mapping 1]: https://create3000.github.io/media/tutorials/images/texture-mapping-1.png
 
 Applying texture transforms
 ===========================
@@ -46,8 +46,8 @@ Texture transforms translate, rotate, and scale the texture coordinates (placing
 |------------------------|------------------------|
 | ![Texture Mapping 2][] | ![Texture Mapping 3][] |
 
-  [Texture Mapping 2]: ../../../uploads/2018/03/texture-mapping-2.png
-  [Texture Mapping 3]: ../../../uploads/2018/03/texture-mapping-3.png
+  [Texture Mapping 2]: https://create3000.github.io/media/tutorials/images/texture-mapping-2.png
+  [Texture Mapping 3]: https://create3000.github.io/media/tutorials/images/texture-mapping-3.png
 
 Texturing a face
 ================
@@ -58,8 +58,8 @@ Bind the texture to a face (stretch the cookie and stick it):
 |---------------|---------------|
 | ![Cookie 1][] | ![Cookie 2][] |
 
-  [Cookie 1]: ../../../uploads/2018/03/cookie-1.png
-  [Cookie 2]: ../../../uploads/2018/03/cookie-2.png
+  [Cookie 1]: https://create3000.github.io/media/tutorials/images/cookie-1.png
+  [Cookie 2]: https://create3000.github.io/media/tutorials/images/cookie-2.png
 
 Working through the texturing process
 =====================================
