@@ -794,7 +794,7 @@ X3D Examples
   </tr>
 </table>
 
-The VolumeRendering example are only working if your browser supports WebGL 2, otherwise the example left black.
+The VolumeRendering examples are only working if your browser supports WebGL 2, otherwise the examples left black.
 
 Download X\_ITE
 ====================================
