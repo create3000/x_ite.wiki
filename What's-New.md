@@ -8,6 +8,7 @@ Bug fixes
 
 - Updated dependencies.
 - Fixed bug with Geometry2D in Safari.
+- Fixed Background rendering on iPhone.
 
 X\_ITE v4.6.10 released
 =======================
