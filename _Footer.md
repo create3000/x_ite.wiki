@@ -1,6 +1,6 @@
 **X3D GitHub Projects**
 
-* [X_ITE X3D Browser](https://github.com/create3000/x_ite)
+* [X_ITE X3D Browser](https://github.com/create3000/x_ite/wiki)
 * [D3 X3D](https://github.com/jamesleesaunders/d3-x3d)
 * [Titania X3D Editor](https://github.com/create3000/titania/wiki)
 
