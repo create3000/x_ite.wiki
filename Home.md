@@ -1012,7 +1012,7 @@ X\_ITE makes use of the XMLHttpRequest object to load files and there's no way r
 
 To work around this problem you must set up a localhost server, than you can access your local files under the web address http://**localhost**/... This can be done using XAMPP from the <https://www.apachefriends.org> website. XAMPP is a completely free, easy to install Apache distribution containing MariaDB, PHP, and Perl. The XAMPP open source package has been set up to be incredibly easy to install and to use.
 
-MacOS users can use [Emporter](https://apps.apple.com/us/app/emporter/id1406832001?mt=12), which can serve files through a web server, and is very easy to use.
+MacOS users can use [Personal Web Server](https://apps.apple.com/de/app/personal-web-server/id1486323797?mt=12), which can serve files through a web server, and is very easy to use.
 
 Report a Bug
 ============
