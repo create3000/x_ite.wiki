@@ -1,3 +1,17 @@
+X\_ITE v4.6.12 preview
+=======================
+
+Bug fixes
+---------
+
+- Better control of navigation with mouse and trackpad on macOS.
+- Emulate middle mouse button when pressing Alt/Option key.
+- Fixed bug in IndexedTriangleFanSet.
+- Updated Shape component to level 5.
+- Fix bug in rotation axis/angle calculation.
+- Very small optimization of transparent shapes.
+- Reworked bindable nodes bind handling.
+
 X\_ITE v4.6.11 released
 =======================
 
