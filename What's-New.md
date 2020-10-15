@@ -6,7 +6,7 @@ X\_ITE v4.6.12 released
 Bug fixes and enhancements
 --------------------------
 
-- Better control of navigation with mouse and trackpad on macOS.
+- Better control of navigation with mouse and trackpad on macOS and tablet devices.
 - Emulate middle mouse button when pressing Alt/Option key.
 - Fixed bug in IndexedTriangleFanSet.
 - Updated Shape component to level 5.
