@@ -3,8 +3,8 @@ X\_ITE v4.6.12 released
 
 *Leipzig, 15th October 2020*: With this release we could fix a lot of small but critical bugs and also had some optimizations for you and better support for macOS.
 
-Bug fixes
----------
+Bug fixes and enhancements
+--------------------------
 
 - Better control of navigation with mouse and trackpad on macOS.
 - Emulate middle mouse button when pressing Alt/Option key.
