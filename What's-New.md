@@ -1,7 +1,7 @@
-X\_ITE v4.6.14 Preview
+X\_ITE v4.6.14 Released
 =======================
 
-*Leipzig, 24th October 2020*: This release fixes some subtle bug with our viewpoint and a bug in XML parser.
+*Leipzig, 24th October 2020*: This release fixes some subtle bug in XML parser when parsing fieldValue element of proto instance.
 
 Bug fixes and enhancements
 --------------------------
