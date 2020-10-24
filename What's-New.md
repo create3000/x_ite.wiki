@@ -1,3 +1,16 @@
+X\_ITE v4.6.14 released
+=======================
+
+*Leipzig, 24th October 2020*: This release fixes some subtle bug with our viewpoint and a bug in XML parser.
+
+Bug fixes and enhancements
+--------------------------
+
+- Fixed Viewpoint near/far clipping.
+- Fixed Viewpoint fieldOfView calculation.
+- Fixed OrthoViewpoint near/far clipping.
+- Fixed XML parser parse MFNode fieldValue element.
+
 X\_ITE v4.6.12 released
 =======================
 
