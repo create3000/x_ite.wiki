@@ -1,4 +1,4 @@
-X\_ITE v4.6.14 Review
+X\_ITE v4.6.14 Preview
 =======================
 
 *Leipzig, 24th October 2020*: This release fixes some subtle bug with our viewpoint and a bug in XML parser.
