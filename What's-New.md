@@ -1,6 +1,19 @@
 X\_ITE v4.6.14 Released
 =======================
 
+*Leipzig, 24th October 2020*: This release fixes a bug with OrthoViewpoint which has encountered in the last release, and some other bugs.
+
+Bug fixes and enhancements
+--------------------------
+
+- Fixed OrthoViewpoint.
+- Fixed Layout component level.
+- Fixed shader select.
+- Implemented shader _activate_ field.
+
+X\_ITE v4.6.14 Released
+=======================
+
 *Leipzig, 24th October 2020*: This release fixes some subtle bug in XML parser when parsing fieldValue element of proto instance.
 
 Bug fixes and enhancements
