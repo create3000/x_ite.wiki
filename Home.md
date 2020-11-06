@@ -900,7 +900,7 @@ Additionally files can be compressed using GZip compression.
 | X3D Encoding | File Extension | MIME Type      |
 |--------------|----------------|----------------|
 | XML          | .x3d, .x3dz    | model/x3d+xml  |
-| JSON         | .x3dj          | model/x3d+json |
+| JSON         | .x3dj, .x3djz  | model/x3d+json |
 | Classic VRML | .x3dv, .x3dvz  | model/x3d+vrml |
 | VRML         | .wrl, .wrz     | model/vrml     |
 

@@ -7,42 +7,13 @@ For X3D developers this means they need to be aware of X3D file types and be abl
 
 The base MIME type for X3D files is: model/x3d. Each file format has its own modifier. XML is +xml, JSON is +json, Classic VRML is +vrml. The following table summarizes the file extension, MIME type, and X3D encoding:
 
-<table class=" table">
-   <thead>
-      <tr>
-         <th>X3D Encoding</th>
-         <th>File Extension</th>
-         <th>MIME Type</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td rowspan="1">XML</td>
-         <td rowspan="1">.x3d, .x3dz</td>
-         <td rowspan="1">model/x3d+xml</td>
-      </tr>
-      <tr>
-         <td>JSON</td>
-         <td>.x3dj</td>
-         <td>model/x3d+json</td>
-      </tr>
-      <tr>
-         <td>Classic VRML</td>
-         <td>.x3dv, .x3dvz</td>
-         <td>model/x3d+vrml</td>
-      </tr>
-      <tr>
-         <td>Binary</td>
-         <td>.x3db, .x3dbz</td>
-         <td>model/x3d+binary</td>
-      </tr>
-      <tr>
-         <td>VRML</td>
-         <td>.wrl, .wrz</td>
-         <td>model/vrml</td>
-      </tr>
-   </tbody>
-</table>
+| X3D Encoding | File Extension | MIME Type        |
+|--------------|----------------|------------------|
+| XML          | .x3d, .x3dz    | model/x3d+xml    |
+| JSON         | .x3dj, .x3djz  | model/x3d+json   |
+| Classic VRML | .x3dv, .x3dvz  | model/x3d+vrml   |
+| Binary       | .x3db, .x3dbz  | model/x3d+binary |
+| VRML         | .wrl, .wrz     | model/vrml       |
 
 The standard mechanism for indicating gzipped files is for the web server to set a special header field called »Content-Encoding«. This field indicates if the content has been encoding beyond that present in the media. This is the field that is used to indicate that the file has been compressed with gzip. When the web browser detects this field, it is responsible for gunzipping the file prior to passing it to the X3D browser.
 
@@ -56,6 +27,7 @@ The simplest way to set your server to correctly display X3D files is to add the
   AddType model/x3d+xml .x3d
   AddType model/x3d+xml .x3dz
   AddType model/x3d+json .x3dj
+  AddType model/x3d+json .x3djz
   AddType model/x3d+vrml .x3dv
   AddType model/x3d+vrml .x3dvz
   AddType model/x3d+binary .x3db
@@ -63,6 +35,7 @@ The simplest way to set your server to correctly display X3D files is to add the
   AddType model/vrml .wrl
   AddType model/vrml .wrz
   AddEncoding gzip .x3dz
+  AddEncoding gzip .x3djz
   AddEncoding gzip .x3dvz
   AddEncoding gzip .x3dbz
   AddEncoding gzip .wrz
