@@ -1,4 +1,4 @@
-X\_ITE v4.6.14 Released
+X\_ITE v4.6.15 Released
 =======================
 
 *Leipzig, 24th October 2020*: This release fixes a bug with OrthoViewpoint which has encountered in the last release, and some other bugs.
