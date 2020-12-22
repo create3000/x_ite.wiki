@@ -1,3 +1,13 @@
+X\_ITE v4.6.17 Released
+=======================
+
+*Leipzig, 22nd December 2020*: This release is a bug fix release. It fixed a minor bug in X3DViewpointNode when the viewpoint is animated.
+
+Bug fixes
+--------------------------
+
+- Fixed a bug in X3DViewointNode when the viewpoint is animated.
+
 X\_ITE v4.6.15 Released
 =======================
 
