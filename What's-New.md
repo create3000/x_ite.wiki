@@ -6,7 +6,7 @@ X\_ITE v4.6.17 Released
 Bug fixes
 --------------------------
 
-- Fixed a bug in X3DViewointNode when the viewpoint is animated.
+- Fixed a bug in X3DViepointNode when the viewpoint is animated.
 
 X\_ITE v4.6.15 Released
 =======================
