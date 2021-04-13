@@ -1,3 +1,13 @@
+X\_ITE v4.6.18 Released
+=======================
+
+*Leipzig, 13th April 2021*: This release is a bug fix release.
+
+Bug fixes
+--------------------------
+
+- Fixed bug with pointing device when padding is applied to X3DCanvas.
+
 X\_ITE v4.6.17 Released
 =======================
 
