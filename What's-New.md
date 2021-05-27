@@ -1,3 +1,15 @@
+X\_ITE v4.6.19 Released
+=======================
+
+*Leipzig, 27th May 2021*: This release is a bug fix release.
+
+Bug fixes
+--------------------------
+
+- Fixed handling of negative radius values in Disk2D.
+- Fixed handling of caps of Extrusion in rare cases.
+- Use negated normal for back faces in TextureCoordinateGenerator.
+
 X\_ITE v4.6.18 Released
 =======================
 
