@@ -350,8 +350,8 @@ X3D Examples
   </tr>
   <tr>
     <td>
-      <a href="https://create3000.github.io/media/examples/H-Anim/HAnimHumanoid/example.html" title="H-Anim » HAnimHumanoid">
-        <img src="https://create3000.github.io/media/examples/H-Anim/HAnimHumanoid/screenshot-small.png" alt="HAnimHumanoid"/>
+      <a href="https://create3000.github.io/media/examples/HAnim/HAnimHumanoid/example.html" title="HAnim » HAnimHumanoid">
+        <img src="https://create3000.github.io/media/examples/HAnim/HAnimHumanoid/screenshot-small.png" alt="HAnimHumanoid"/>
       </a>
     </td>
     <td>
