@@ -58,7 +58,7 @@ Replace the current world with this new scene that has been loaded or constructe
 
 The string may be any valid X3D content in any language supported by the browser implementation. If the browser does not support the content encoding the appropriate exception will be thrown.
 
-### X3DScene **createX3DFromString** (*String x3dSyntax, Function success, Function error*)
+### X3DScene **createX3DFromString** (*String x3dSyntax, Function success[, Function error]*)
 
 Async version of `createX3DFromString`. The string may be any valid X3D content in any language supported by the browser implementation. If the browser does not support the content encoding the appropriate exception will be thrown.
 
@@ -77,7 +77,7 @@ Load the passed URL, using the passed parameter string to possibly redirect it t
 
 Imports a X3D XML DOM document or fragment, converts it, and returns the resulting scene object.
 
-### void **importDocument** (*DOMObject dom, Function success, Function error*)
+### void **importDocument** (*DOMObject dom, Function success[, Function error]*)
 
 Async version of `importDocument`. Imports a X3D XML DOM document or fragment, converts it, and calls the success function with scene argument, or error on error.
 
@@ -88,7 +88,7 @@ error: function (error) { ... }
 
 Imports a X3D JSON document or fragment, converts it, and returns the resulting scene object.
 
-### void **importJS** (*DOMObject dom, Function success, Function error*)
+### void **importJS** (*DOMObject dom, Function success[, Function error]*)
 
 Async version of `importJS`. Imports a X3D JSON document or fragment, converts it, and calls the success function with scene argument, or error on error.
 
