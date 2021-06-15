@@ -6,7 +6,7 @@ X\_ITE v4.6.20 Released
 Bug fixes
 --------------------------
 
-- Fixed bug in .importDocument and .importJS.
+- Fixed bug in X3DBrowser.importDocument and X3DBrowser.importJS.
 
 X\_ITE v4.6.19 Released
 =======================
