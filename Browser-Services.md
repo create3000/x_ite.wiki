@@ -60,7 +60,7 @@ The string may be any valid X3D content in any language supported by the browser
 
 ### X3DScene **createX3DFromString** (*String x3dSyntax, Function success, Function error*)
 
-Async version of createX3DFromString . The string may be any valid X3D content in any language supported by the browser implementation. If the browser does not support the content encoding the appropriate exception will be thrown.
+Async version of `createX3DFromString`. The string may be any valid X3D content in any language supported by the browser implementation. If the browser does not support the content encoding the appropriate exception will be thrown.
 
 success: function (scene) { ... },
 error: function (error) { ... }
@@ -79,7 +79,7 @@ Imports a X3D XML DOM document or fragment, converts it, and returns the resulti
 
 ### void **importDocument** (*DOMObject dom, Function success, Function error*)
 
-Imports a X3D XML DOM document or fragment, converts it, and calls the success function with scene argument, or error on error.
+Async version of `importDocument`. Imports a X3D XML DOM document or fragment, converts it, and calls the success function with scene argument, or error on error.
 
 success: function (scene) { ... },
 error: function (error) { ... }
@@ -90,7 +90,7 @@ Imports a X3D JSON document or fragment, converts it, and returns the resulting 
 
 ### void **importJS** (*DOMObject dom, Function success, Function error*)
 
-Imports a X3D JSON document or fragment, converts it, and calls the success function with scene argument, or error on error.
+Async version of `importJS`. Imports a X3D JSON document or fragment, converts it, and calls the success function with scene argument, or error on error.
 
 success: function (scene) { ... },
 error: function (error) { ... }
