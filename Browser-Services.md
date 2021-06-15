@@ -70,9 +70,23 @@ Load the passed URL, using the passed parameter string to possibly redirect it t
 
 Imports a X3D XML DOM document or fragment, converts it, and returns the resulting scene object.
 
+### void **importDocument** (*DOMObject dom*, success, error)
+
+Imports a X3D XML DOM document or fragment, converts it, and calls the success function with scene argument, or error on error.
+
+success: function (scene) { ... },
+error: function (error) { ... }
+
 ### X3DScene **importJS** (*Object json*)
 
 Imports a X3D JSON document or fragment, converts it, and returns the resulting scene object.
+
+### void ** importJS** (*DOMObject dom*, success, error)
+
+Imports a X3D JSON document or fragment, converts it, and calls the success function with scene argument, or error on error.
+
+success: function (scene) { ... },
+error: function (error) { ... }
 
 ### String **getBrowserProperty** (*String name*)
 
