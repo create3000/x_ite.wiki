@@ -32,7 +32,7 @@ X3D (function ()
 
   var Browser = X3D .getBrowser ("X3DCanvas.browser");
 
-  browser .loadURL (new X3D .MFNode ("/path/to/your/world.x3dv"),
+  Browser .loadURL (new X3D .MFNode ("/path/to/your/world.x3dv"),
                     new X3D .MFNode ());
 });
 
