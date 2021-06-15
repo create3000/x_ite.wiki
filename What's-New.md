@@ -1,3 +1,13 @@
+X\_ITE v4.6.20 Released
+=======================
+
+*Leipzig, 15th Hune 2021*: This release is a bug fix release.
+
+Bug fixes
+--------------------------
+
+- Fixed bug in .importDocument and .importJS.
+
 X\_ITE v4.6.19 Released
 =======================
 
