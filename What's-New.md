@@ -1,7 +1,7 @@
 X\_ITE v4.6.20 Released
 =======================
 
-*Leipzig, 15th Hune 2021*: This release is a bug fix release.
+*Leipzig, 15th June 2021*: This release is a bug fix release.
 
 Bug fixes
 --------------------------
