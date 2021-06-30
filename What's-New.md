@@ -1,3 +1,13 @@
+X\_ITE v4.6.21 Released
+=======================
+
+*Leipzig, 30th June 2021*: This release is a bug fix release.
+
+Bug fixes
+--------------------------
+
+- Hide Shape node of GeneratedCubeMapTexture when generating texture itself.
+
 X\_ITE v4.6.20 Released
 =======================
 
