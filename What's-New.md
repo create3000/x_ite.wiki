@@ -7,7 +7,7 @@ Bug fixes
 --------------------------
 
 - Changed ComposedCubMapTexture field names.
-- Updated ComposedCubeMapTexture to V4.
+- Modified finiteRotationAxis default value..
 
 X\_ITE v4.6.21 Released
 =======================
