@@ -1,3 +1,14 @@
+X\_ITE v4.6.22 Released
+=======================
+
+*Leipzig, 2nd July 2021*: This release is a bug fix release.
+
+Bug fixes
+--------------------------
+
+- Changed ComposedCubMapTexture field names.
+- Updated ComposedCubeMapTexture to V4.
+
 X\_ITE v4.6.21 Released
 =======================
 
