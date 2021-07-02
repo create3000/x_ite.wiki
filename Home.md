@@ -816,8 +816,8 @@ GitCDN serves raw files directly from GitHub with proper Content-Type headers an
 **Snipped:**
 
 ```html
-<link rel="stylesheet" type="text/css" href="https://create3000.github.io/code/x_ite/4.6.21/dist/x_ite.css"/>
-<script type="text/javascript" src="https://create3000.github.io/code/x_ite/4.6.21/dist/x_ite.min.js"></script>
+<link rel="stylesheet" type="text/css" href="https://create3000.github.io/code/x_ite/4.6.22/dist/x_ite.css"/>
+<script type="text/javascript" src="https://create3000.github.io/code/x_ite/4.6.22/dist/x_ite.min.js"></script>
 ```
 
 ### Latest Stable Version
