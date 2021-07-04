@@ -224,19 +224,19 @@ Returns a browser option with the corresponding name.
          <td>Medium</td>
       </tr>
       <tr>
-         <td>Gravity\*</td>
+         <td>Gravity</td>
          <td>Default is gravity of Earth.</td>
          <td>Number</td>
          <td>9.80665</td>
       </tr>
       <tr>
-         <td>LogarithmicDepthBuffer\*</td>
+         <td>LogarithmicDepthBuffer</td>
          <td>Whether to use a logarithmic depth buffer. It may be neccesary to use this if dealing with huge differences in scale in a single scene.</td>
          <td>Boolean</td>
          <td>false</td>
       </tr>
       <tr>
-         <td>StraightenHorizon\*</td>
+         <td>StraightenHorizon</td>
          <td>Whether the Examine viewer should straighten the horizon when navigating.</td>
          <td>Boolean</td>
          <td>false</td>
@@ -244,7 +244,7 @@ Returns a browser option with the corresponding name.
    </tbody>
 </table>
 
-<small class="small">\*non standard</small>
+<small class="small">non standard</small>
 
 ### void **setBrowserOption** (*String name, Object value*)
 
