@@ -7,7 +7,8 @@ Bug fixes
 --------------------------
 
 - Changed ComposedCubMapTexture field names.
-- Modified finiteRotationAxis default value..
+- Modified finiteRotationAxis default value.
+- Improved loading of X3DBackgroundNode nodes and ComposedCubeMap nodes.
 
 X\_ITE v4.6.21 Released
 =======================
