@@ -1,3 +1,8 @@
+X\_ITE v4.6.23 Released
+=======================
+
+*Leipzig, 31st October 2021*: Updated dependencies and reduces file size a tiny bit.
+
 X\_ITE v4.6.22 Released
 =======================
 
