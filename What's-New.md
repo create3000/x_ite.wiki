@@ -7,6 +7,7 @@ Bug fixes
 --------------------------
 
 - Fixed TransformSensor handling.
+- Fixed X3DBindableNode handling when child of a Switch or LOD node.
 
 X\_ITE v4.6.23 Released
 =======================
