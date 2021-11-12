@@ -1,3 +1,13 @@
+X\_ITE v4.6.24 Released
+=======================
+
+*Leipzig, 12th November 2021*: This release is a bug fix release.
+
+Bug fixes
+--------------------------
+
+- Fixed TransformSensor handling.
+
 X\_ITE v4.6.23 Released
 =======================
 
