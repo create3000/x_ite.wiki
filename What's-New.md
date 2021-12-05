@@ -1,3 +1,24 @@
+X\_ITE v4.7.0 Released
+=======================
+
+*Leipzig, 5th December 2021*: This release implements some of the new X3Dv4 features. X3Dv4 Draft is available at https://www.web3d.org/specifications/X3Dv4Draft/ISO-IEC19775-1v4-CD1/Part01/Architecture.html.
+
+New Features
+--------------------------
+
+- Added X3DLightNode.shadows field.
+- Updated range of X3DLightNode.intensity.
+- Added X3DShapeNode.castShadow field.
+- Added Appearance.alphaMode and Apprearance.alphaCutoff field.
+- Added X3DBoundedBox.visible and X3DBoundedBox.bboxDisplay field.
+- Updated access type of WorldInfo.title and WorldInfo.info field to match X3Dv4.
+- Add context menu "Show World Info" menu item, if an WorldInfo node exists.
+
+Bug fixes
+--------------------------
+
+- Changed Extrusion SCPyAxis calculation.
+
 X\_ITE v4.6.24 Released
 =======================
 
